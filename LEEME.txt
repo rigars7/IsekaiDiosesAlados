@@ -1,4 +1,6 @@
-ISEKAI DIOSES ALADOS - 10 jefes finales (RimWorld 1.7)
+ISEKAI DIOSES ALADOS v2.0.0 - 10 jefes finales (RimWorld 1.7)
+
+IDENTIFICACION: About.xml modVersion=2.0.0 / DLL AssemblyVersion=2.0.0.0
 
 CONTENIDO
 - 10 dioses alados crecientes (Ángel Caído -> Dios Supremo), basados en el Arcángel de Isekai Creatures.

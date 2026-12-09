@@ -1,6 +1,13 @@
 # ISEKAI DIOSES ALADOS
 
+**Versión: 2.0.0** (`About.xml`, `AssemblyVersion` y `FileVersion` del DLL coinciden).
+
 **10 jefes finales alados de poder creciente para RimWorld 1.7**, construidos sobre Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons y Mana Odyssey. Compatible con RimWorld Multiplayer.
+
+## Historial de versiones
+
+- **2.0.0** – Cadena de misiones corregida (usa `Pawn.kindDef`), respaldo de spawn en el sitio, botín al morir, instalación del componente en partidas ya cargadas, 10 dioses como `isBoss` con vida ×10 creciente, hechizos Light completos (Prismatic Cage, Sunburst, Sword of Heaven, Advent, Mana Domain: Elysium) y alcance ampliado por nivel.
+- **1.0** – Versión inicial (sin probar): quests, jefes y botín por clase.
 
 ![Dios alado (arte base del Arcángel de Isekai Creatures)](docs/images/god_archangel.png)
 
