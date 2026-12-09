@@ -17,6 +17,20 @@ Una cadena de diez encounters. Cada dios es más grande, más resistente y lanza
 - **Ataques**: espada celestial + lanza de luz, y un `CompProperties_AoeStrike` con radio `7 + nivel` y daño `60 + 22 × nivel`.
 - **Evento**: quest de cacería de sitio en el mapa mundial, creada por el worker propio de Isekai. La primera está disponible desde el día 1, **sin vencimiento** hasta que la aceptes. Tras matar a un dios, la siguiente aparece **7 días después**, con 14 días para aceptarla.
 
+## Mods obligatorios
+
+Para que funcione correctamente **deben estar activos**:
+
+1. **Harmony** (`brrainz.harmony`)
+2. **Isekai RPG Leveling** (`JellyCreative.IsekaiLeveling`) – base de rangos, quests y hechizos.
+3. **ISEKAI CREATURES ADD-ON** (`Poupun.IsekaiCreaturesAddon`) – raza base del Arcángel y tabla de rangos.
+4. **ISEKAI DUNGEONS ADD-ON** (`Poupun.IsekaiDungeonsAddon`) – cofres y sistema de reel.
+5. **MANA ODYSSEY** (`JellyCreative.AManaOdyssey`) – magia, hechizos y anillos artefacto.
+
+Opcional pero recomendado: **RimWorld Multiplayer** (`rimworld.multiplayer`). Sin él el mod funciona en singleplayer; con él, la cadena corre solo en el host.
+
+El orden de carga debe ser el indicado en `About/About.xml` (este mod va después de todos los anteriores).
+
 ## Instalación
 
 1. Copia la carpeta `IsekaiDiosesAlados` a `...\RimWorld\Mods\`.
@@ -61,6 +75,13 @@ La cadena avanza con la muerte del jefe (cotejando `Pawn.kindDef`, no `Pawn.def`
 | 10 | **Dios Supremo** | Nation | 11800 | 49 | 280 / 17 |
 
 El dios final es el único que suelta **dos** cofres de jade y las reliquias de mayor calidad de toda la cadena.
+
+### Magia, alcance y resistencia
+
+- **Vida**: `baseHealthScale` de **149,5** (dios 1) a **1225** (dios 10): diez veces el valor original, creciendo con el eslabón de la cadena.
+- **Hechizos adicionales** (todos los dioses, vía `CompManaCore`): **Prismatic Cage**, **Sunburst**, **Sword of Heaven**, **Advent** y **Mana Domain: Elysium**, además de los de su afinidad Light.
+- **Alcance**: `SpellContext.Range` se multiplica por `1 + 0,5 × nivel` y recibe `+6 × nivel` celdas, para que peleen a distancia. El rango crece con cada eslabón.
+- **Jefes de mundo**: `isBoss=true` en los 10 `PawnKindDef`, `combatPower` de 3700 a 11800 (elegibles para el sistema de world boss de Isekai) y spawn en sitios del mapa mundial.
 
 ---
 

@@ -16,5 +16,6 @@
     <Reference Include="IsekaiLeveling"><HintPath>ref/IsekaiLeveling.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="IsekaiCreatures"><HintPath>ref/IsekaiCreatures.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="RimworldMultiplayer.Api"><HintPath>ref/RimworldMultiplayer.Api.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="AManaOdyssey"><HintPath>ref/AManaOdyssey.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
 </Project>

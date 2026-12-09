@@ -14,7 +14,7 @@
     </statBases>
     <race>
       <baseBodySize>4.12</baseBodySize>
-      <baseHealthScale>13</baseHealthScale>
+      <baseHealthScale>149.5</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -43,7 +43,7 @@
     </statBases>
     <race>
       <baseBodySize>4.44</baseBodySize>
-      <baseHealthScale>17</baseHealthScale>
+      <baseHealthScale>221</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -72,7 +72,7 @@
     </statBases>
     <race>
       <baseBodySize>4.76</baseBodySize>
-      <baseHealthScale>21</baseHealthScale>
+      <baseHealthScale>304.5</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -101,7 +101,7 @@
     </statBases>
     <race>
       <baseBodySize>5.08</baseBodySize>
-      <baseHealthScale>25</baseHealthScale>
+      <baseHealthScale>400</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -130,7 +130,7 @@
     </statBases>
     <race>
       <baseBodySize>5.4</baseBodySize>
-      <baseHealthScale>29</baseHealthScale>
+      <baseHealthScale>507.5</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -159,7 +159,7 @@
     </statBases>
     <race>
       <baseBodySize>5.72</baseBodySize>
-      <baseHealthScale>33</baseHealthScale>
+      <baseHealthScale>627</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -188,7 +188,7 @@
     </statBases>
     <race>
       <baseBodySize>6.04</baseBodySize>
-      <baseHealthScale>37</baseHealthScale>
+      <baseHealthScale>758.5</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -217,7 +217,7 @@
     </statBases>
     <race>
       <baseBodySize>6.36</baseBodySize>
-      <baseHealthScale>41</baseHealthScale>
+      <baseHealthScale>902</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -246,7 +246,7 @@
     </statBases>
     <race>
       <baseBodySize>6.68</baseBodySize>
-      <baseHealthScale>45</baseHealthScale>
+      <baseHealthScale>1057.5</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -275,7 +275,7 @@
     </statBases>
     <race>
       <baseBodySize>7</baseBodySize>
-      <baseHealthScale>49</baseHealthScale>
+      <baseHealthScale>1225</baseHealthScale>
       <lifeStageAges><li><def>IsekaiHumanoid_Large_Stage</def><minAge>0</minAge></li></lifeStageAges>
       <soundCall>Isekai_Archangel_Call</soundCall>
       <soundWounded>Isekai_Archangel_Wounded</soundWounded>
@@ -292,4 +292,5 @@
     </comps>
   </ThingDef>
 </Defs>
+
 

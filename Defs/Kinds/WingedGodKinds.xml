@@ -4,7 +4,7 @@
     <defName>IsekaiGod_Kind_1</defName>
     <label>Ãngel CaÃ­do</label>
     <race>IsekaiGod_Race_1</race>
-    <combatPower>3700</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>3700</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -19,7 +19,7 @@
     <defName>IsekaiGod_Kind_2</defName>
     <label>SerafÃ­n</label>
     <race>IsekaiGod_Race_2</race>
-    <combatPower>4600</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>4600</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -34,7 +34,7 @@
     <defName>IsekaiGod_Kind_3</defName>
     <label>QuerubÃ­n</label>
     <race>IsekaiGod_Race_3</race>
-    <combatPower>5500</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>5500</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -49,7 +49,7 @@
     <defName>IsekaiGod_Kind_4</defName>
     <label>ArcÃ¡ngel</label>
     <race>IsekaiGod_Race_4</race>
-    <combatPower>6400</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>6400</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -64,7 +64,7 @@
     <defName>IsekaiGod_Kind_5</defName>
     <label>Dominio</label>
     <race>IsekaiGod_Race_5</race>
-    <combatPower>7300</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>7300</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -79,7 +79,7 @@
     <defName>IsekaiGod_Kind_6</defName>
     <label>Virtud</label>
     <race>IsekaiGod_Race_6</race>
-    <combatPower>8200</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>8200</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -94,7 +94,7 @@
     <defName>IsekaiGod_Kind_7</defName>
     <label>Potestad</label>
     <race>IsekaiGod_Race_7</race>
-    <combatPower>9100</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>9100</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -109,7 +109,7 @@
     <defName>IsekaiGod_Kind_8</defName>
     <label>Principado</label>
     <race>IsekaiGod_Race_8</race>
-    <combatPower>10000</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>10000</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -124,7 +124,7 @@
     <defName>IsekaiGod_Kind_9</defName>
     <label>Trono</label>
     <race>IsekaiGod_Race_9</race>
-    <combatPower>10900</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>10900</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -139,7 +139,7 @@
     <defName>IsekaiGod_Kind_10</defName>
     <label>Dios Supremo</label>
     <race>IsekaiGod_Race_10</race>
-    <combatPower>11800</combatPower>
+    <isBoss>true</isBoss>`n    <combatPower>11800</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -151,5 +151,6 @@
     </lifeStages>
   </PawnKindDef>
 </Defs>
+
 
 
