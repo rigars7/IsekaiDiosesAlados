@@ -39,6 +39,8 @@ Log esperado:
 
 Toda la lógica de la cadena (creación de quests, avance y recompensas) se ejecuta **solo en el host** (`Multiplayer.IsHost`). Los sitios, pawns y objetos se crean con `PawnGenerator.GeneratePawn`, `GenSpawn.Spawn` y el flujo de quests vanilla, que RimWorld Multiplayer ya sincroniza. No hay estados propios que sincronizar a mano.
 
+Además, `Source/SpawnGuard.cs` añade una segunda pasada en `Map.FinalizeInit`: llama al hook de Isekai y, si por cualquier motivo el jefe no está en el mapa del sitio, lo genera directamente allí. Esto evita que una quest se compllete con el sitio vacío.
+
 ---
 
 ## Los diez dioses
