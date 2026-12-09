@@ -37,6 +37,11 @@ public class GodChainComponent : GameComponent
             started = true;
             nextTick = now;                       // first offer on day one
         }
+        // A save created with an older build can have "started" but no quest and no timer.
+        // Offer again instead of leaving the player without any mission.
+        if (started && nextTick < 0 && nextIndex < Startup.Count &&
+            !killed[nextIndex] && string.IsNullOrEmpty(currentQuestName))
+            nextTick = now;
         // If a quest ended on its own (expired, failed, or an empty site auto-completing)
         // without our kill hook ever firing, still move the chain forward.
         if (nextTick < 0 && nextIndex < Startup.Count && !string.IsNullOrEmpty(currentQuestName) && !killed[nextIndex])
