@@ -14,13 +14,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T1</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T1</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T1</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T1</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestPlain</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_2</defName>
@@ -36,13 +29,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T2</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T2</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T2</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T2</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestPlain</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_3</defName>
@@ -58,13 +44,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T3</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T3</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T3</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T3</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestPlain</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_4</defName>
@@ -80,13 +59,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T4</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T4</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T4</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T4</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestFine</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_5</defName>
@@ -102,13 +74,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T5</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T5</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T5</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T5</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestFine</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_6</defName>
@@ -124,13 +89,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T6</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T6</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T6</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T6</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestFine</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_7</defName>
@@ -146,13 +104,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T7</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T7</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T7</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T7</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestGrand</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_8</defName>
@@ -168,13 +119,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T8</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T8</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T8</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T8</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestGrand</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_9</defName>
@@ -190,13 +134,6 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T9</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T9</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T9</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T9</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestGrand</thingDef><count>1</count></li>
-    </fixedInventory>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
     <defName>IsekaiGod_Kind_10</defName>
@@ -212,13 +149,7 @@
         <drawOffset>(0, 0, 1.8)</drawOffset>
       </bodyGraphicData></li>
     </lifeStages>
-    <fixedInventory>
-      <li><thingDef>IsekaiGodRelic_Melee_T10</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Ranged_T10</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Mage_T10</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiGodRelic_Amulet_T10</thingDef><count>1</count></li>
-      <li><thingDef>IsekaiDungeons_TreasureChestMythic</thingDef><count>2</count></li>
-    </fixedInventory>
   </PawnKindDef>
 </Defs>
+
 

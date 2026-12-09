@@ -62,7 +62,7 @@ El dios final es el único que suelta **dos** cofres de jade y las reliquias de 
 
 ## Drop table
 
-Cada dios lleva su botín en `fixedInventory`, por lo que RimWorld lo suelta al morir por caminos vanilla (sincronizados en MP). Además, el cofre utiliza el sistema de reel de Isekai Dungeons y puede contener **cualquier arma/armadura forjable** de la partida, con sesgo por grado técnico del cofre.
+El botín se genera **al morir el dios**, desde código del host con `GenPlace.TryPlaceThing` (camino vanilla sincronizado por MP). Se dejó de usar `fixedInventory` porque un inventario grande puede hacer fallar `PawnGenerator` y dejar el sitio de la quest vacío. Además, el cofre utiliza el sistema de reel de Isekai Dungeons y puede contener **cualquier arma/armadura forjable** de la partida, con sesgo por grado técnico del cofre.
 
 ### Botín garantizado por dios
 

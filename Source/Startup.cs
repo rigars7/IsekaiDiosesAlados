@@ -1,5 +1,6 @@
 ﻿using HarmonyLib;
 using IsekaiLeveling.MobRanking;
+using RimWorld;
 using RimworldMultiplayer.Api;
 using Verse;
 
@@ -32,9 +33,9 @@ public static class Startup
         Log.Message("[Isekai Dioses Alados] 10 dioses registrados; cadena de quests instalada.");
     }
 
-    // The loot (weapons, rings, collars and chests) is carried in each god's fixedInventory,
-    // so RimWorld drops it on death through vanilla paths that Multiplayer already syncs.
-    // This patch only advances the quest chain, on the host only.
+    // Loot is NOT put in fixedInventory: a big inventory can make PawnGenerator fail on a
+    // quest site (the site ends up empty and the quest completes instantly). Instead the
+    // host places the items next to the corpse with vanilla GenPlace, which MP syncs.
     static void OnPawnKilled(Pawn __instance)
     {
         if (__instance?.def == null || !Multiplayer.IsHost || Current.Game == null) return;
@@ -43,8 +44,41 @@ public static class Startup
         {
             if (defName != KindNames[i]) continue;
             Current.Game.GetComponent<GodChainComponent>()?.NotifyGodKilled(i);
+            DropLoot(__instance, i);
             return;
         }
+    }
+
+    private static void DropLoot(Pawn pawn, int index)
+    {
+        Map map = pawn.Map;
+        if (map == null || !pawn.Position.IsValid) return;
+        int tier = index + 1;
+        string[] items =
+        {
+            "IsekaiGodRelic_Melee_T" + tier,
+            "IsekaiGodRelic_Ranged_T" + tier,
+            "IsekaiGodRelic_Mage_T" + tier,
+            "IsekaiGodRelic_Amulet_T" + tier
+        };
+        foreach (string defName in items)
+        {
+            var def = DefDatabase<ThingDef>.GetNamedSilentFail(defName);
+            if (def != null) GenPlace.TryPlaceThing(ThingMaker.MakeThing(def), pawn.Position, map, ThingPlaceMode.Near);
+        }
+
+        string chest = tier <= 3 ? "IsekaiDungeons_TreasureChestPlain"
+                     : tier <= 6 ? "IsekaiDungeons_TreasureChestFine"
+                     : tier <= 9 ? "IsekaiDungeons_TreasureChestGrand"
+                                 : "IsekaiDungeons_TreasureChestMythic";
+        var chestDef = DefDatabase<ThingDef>.GetNamedSilentFail(chest);
+        if (chestDef != null)
+        {
+            int count = tier == Count ? 2 : 1;
+            for (int n = 0; n < count; n++)
+                GenPlace.TryPlaceThing(ThingMaker.MakeThing(chestDef), pawn.Position, map, ThingPlaceMode.Near);
+        }
+        Messages.Message("[Isekai Dioses Alados] " + GodChainComponent.Nombre(index) + " ha caído. Sus reliquias y cofres yacen junto al cadáver.", MessageTypeDefOf.PositiveEvent);
     }
 }
 

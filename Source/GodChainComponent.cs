@@ -77,7 +77,7 @@ public class GodChainComponent : GameComponent
 
     private static int now() => Find.TickManager.TicksGame;
 
-    private static string Nombre(int i)
+    public static string Nombre(int i)
     {
         string[] n = { "Ángel Caído", "Serafín", "Querubín", "Arcángel", "Dominio", "Virtud", "Potestad", "Principado", "Trono", "Dios Supremo" };
         return n[Math.Min(i, n.Length - 1)];
