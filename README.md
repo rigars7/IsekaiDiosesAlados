@@ -39,7 +39,9 @@ Log esperado:
 
 Toda la lógica de la cadena (creación de quests, avance y recompensas) se ejecuta **solo en el host** (`Multiplayer.IsHost`). Los sitios, pawns y objetos se crean con `PawnGenerator.GeneratePawn`, `GenSpawn.Spawn` y el flujo de quests vanilla, que RimWorld Multiplayer ya sincroniza. No hay estados propios que sincronizar a mano.
 
-Además, `Source/SpawnGuard.cs` añade una segunda pasada en `Map.FinalizeInit`: llama al hook de Isekai y, si por cualquier motivo el jefe no está en el mapa del sitio, lo genera directamente allí. Esto evita que una quest se compllete con el sitio vacío.
+Además, `Source/SpawnGuard.cs` añade una segunda pasada en `Map.FinalizeInit`: llama al hook de Isekai y, si por cualquier motivo el jefe no está en el mapa del sitio, lo genera directamente allí. Esto evita que una quest se complete con el sitio vacío.
+
+La cadena avanza con la muerte del jefe (cotejando `Pawn.kindDef`, no `Pawn.def`, que es la raza). Si una quest termina por vencimiento o fallo sin que se registrara la muerte, `GodChainComponent` también la cierra y programa la siguiente 7 días después, para que la cadena nunca se quede parada.
 
 ---
 

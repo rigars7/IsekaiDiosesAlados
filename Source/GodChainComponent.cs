@@ -23,6 +23,7 @@ public class GodChainComponent : GameComponent
     private bool started;
     private int nextIndex;
     private int nextTick = -1;
+    private string currentQuestName;
     private List<bool> killed = Enumerable.Repeat(false, Startup.Count).ToList();
 
     public GodChainComponent(Game game) : base() { }
@@ -35,6 +36,20 @@ public class GodChainComponent : GameComponent
         {
             started = true;
             nextTick = now;                       // first offer on day one
+        }
+        // If a quest ended on its own (expired, failed, or an empty site auto-completing)
+        // without our kill hook ever firing, still move the chain forward.
+        if (nextTick < 0 && nextIndex < Startup.Count && !string.IsNullOrEmpty(currentQuestName) && !killed[nextIndex])
+        {
+            Quest ended = Current.Game.questManager.QuestsListForReading.FirstOrDefault(q => q.name == currentQuestName);
+            if (ended != null && ended.State != QuestState.NotYetAccepted && ended.State != QuestState.Ongoing)
+            {
+                currentQuestName = null;
+                int done = nextIndex;
+                nextIndex++;
+                nextTick = nextIndex < Startup.Count ? now + RepeatDays * DayTicks : -1;
+                Messages.Message("[Isekai Dioses Alados] " + Nombre(done) + " cerrado sin muerte confirmada. Siguiente dios en " + RepeatDays + " días.", MessageTypeDefOf.NeutralEvent);
+            }
         }
         if (nextTick < 0 || now < nextTick) return;
         if (nextIndex >= Startup.Count) { nextTick = -1; return; }
@@ -67,6 +82,7 @@ public class GodChainComponent : GameComponent
 
             q.acceptanceExpireTick = index == 0 ? -1 : now() + AcceptDays * DayTicks;
             q.SetNotYetAccepted();
+            currentQuestName = q.name;
             Log.Message("[Isekai Dioses Alados] Quest ofrecida: " + q.name);
         }
         catch (Exception e)
@@ -89,6 +105,7 @@ public class GodChainComponent : GameComponent
         killed[index] = true;
         if (index == nextIndex)
         {
+            currentQuestName = null;
             nextIndex++;
             nextTick = nextIndex < Startup.Count ? now() + RepeatDays * DayTicks : -1;
             Messages.Message("[Isekai Dioses Alados] " + Nombre(index) + " ha caído. Sus reliquias yacen donde murió.", MessageTypeDefOf.PositiveEvent);
@@ -101,6 +118,7 @@ public class GodChainComponent : GameComponent
         Scribe_Values.Look(ref started, "godStarted", false);
         Scribe_Values.Look(ref nextIndex, "godNextIndex", 0);
         Scribe_Values.Look(ref nextTick, "godNextTick", -1);
+        Scribe_Values.Look(ref currentQuestName, "godCurrentQuest", null);
         Scribe_Collections.Look(ref killed, "godKilled", LookMode.Value);
         if (killed == null || killed.Count != Startup.Count) killed = Enumerable.Repeat(false, Startup.Count).ToList();
     }

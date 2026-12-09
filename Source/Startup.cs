@@ -38,8 +38,10 @@ public static class Startup
     // host places the items next to the corpse with vanilla GenPlace, which MP syncs.
     static void OnPawnKilled(Pawn __instance)
     {
-        if (__instance?.def == null || !Multiplayer.IsHost || Current.Game == null) return;
-        string defName = __instance.def.defName;
+        if (__instance?.kindDef == null || !Multiplayer.IsHost || Current.Game == null) return;
+        // A pawn's .def is its race ThingDef; the PawnKindDef is .kindDef. Comparing the
+        // former against our kind names was why the chain never advanced.
+        string defName = __instance.kindDef.defName;
         for (int i = 0; i < Count; i++)
         {
             if (defName != KindNames[i]) continue;
