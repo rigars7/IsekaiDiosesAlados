@@ -1,0 +1,30 @@
+ISEKAI DIOSES ALADOS - 10 jefes finales (RimWorld 1.7)
+
+CONTENIDO
+- 10 dioses alados crecientes (Ángel Caído -> Dios Supremo), basados en el Arcángel de Isekai Creatures.
+- Magia de Mana Odyssey a nivel máximo (rango SSS/Nation registrado en el código).
+- Ataque de área de gran radio + armadura y salud muy altas: no son carne de cañón.
+- Cada dios suelta 4 reliquias (espada, arco, anillo con hechizo, collar) + 1 cofre de Isekai
+  (el dios final suelta 2 cofres de jade y las mejores reliquias).
+- Quest de sitio en el mapa mundial creada con el sistema propio de Isekai.
+- Primera quest disponible desde el día 1, sin vencimiento hasta que la aceptes.
+- Después de cada victoria, la siguiente aparece 7 días después (14 días para aceptarla).
+- Textos en español.
+- Compatible con RimWorld Multiplayer: la cadena y las quests se crean SOLO en el host;
+  los spawns y el botín usan caminos vanilla que MP ya sincroniza.
+
+INSTALACIÓN
+1. Copia la carpeta "IsekaiDiosesAlados" a:
+   C:\Users\Chelo\Downloads\AnkerGames\Games\RimWorld-261\RimWorld\Mods\
+2. Actívala en el cargador de mods en TODOS los jugadores (host e invitados),
+   después de Isekai Leveling, Isekai Creatures, Isekai Dungeons, Mana Odyssey y Multiplayer.
+3. Al iniciar una partida nueva verás la primera quest en la pestaña de Quests.
+   Si ya tenías una partida, la primera quest aparecerá al cargar.
+
+LOG
+Debería aparecer: [Isekai Dioses Alados] 10 dioses registrados; cadena de quests instalada.
+Si algo falla, busca [Isekai Dioses Alados] en Player.log y pégalo aquí.
+
+FUENTE
+El código está en Source\. El DLL ya está compilado en Assemblies\ (0 errores, 0 advertencias).
+Los archivos de Source\ref\ solo sirven para recompilar; no hace falta copiarlos aparte.

@@ -1,0 +1,6 @@
+Source/obj/
+Source/bin/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

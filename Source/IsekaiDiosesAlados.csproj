@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>IsekaiDiosesAlados</AssemblyName>
+    <OutputPath>$(MSBuildProjectDirectory)/../Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5013-unstable" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.7" ExcludeAssets="runtime" PrivateAssets="all" />
+    <Reference Include="IsekaiLeveling"><HintPath>ref/IsekaiLeveling.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="IsekaiCreatures"><HintPath>ref/IsekaiCreatures.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="RimworldMultiplayer.Api"><HintPath>ref/RimworldMultiplayer.Api.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
