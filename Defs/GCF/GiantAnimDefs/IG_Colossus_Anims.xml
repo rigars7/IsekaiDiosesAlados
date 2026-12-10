@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Serafín Colosal - idle: slow breathing and asymmetric wing hover. Loop closes at tick 60. -->
+  <GiantCreatureFramework.GiantAnimDef>
+    <defName>IG_Colossus_Anim_Idle</defName>
+    <label>Serafín Colosal - inactivo</label>
+    <durationTicks>60</durationTicks>
+    <loop>true</loop>
+    <blendInTicks>8</blendInTicks>
+    <tracks>
+      <li>
+        <nodeId>ig_colossus_core</nodeId>
+        <keyframes>
+          <li><tick>0</tick><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>30</tick><sagittalPitch>2.5</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>60</tick><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_l</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><coronalFlap>-8</coronalFlap><easing>Sine</easing></li>
+          <li><tick>15</tick><angle>-4</angle><coronalFlap>2</coronalFlap><easing>Sine</easing></li>
+          <li><tick>30</tick><angle>0</angle><coronalFlap>10</coronalFlap><easing>Sine</easing></li>
+          <li><tick>45</tick><angle>4</angle><coronalFlap>2</coronalFlap><easing>Sine</easing></li>
+          <li><tick>60</tick><angle>0</angle><coronalFlap>-8</coronalFlap><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_r</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><coronalFlap>8</coronalFlap><easing>Sine</easing></li>
+          <li><tick>15</tick><angle>4</angle><coronalFlap>-2</coronalFlap><easing>Sine</easing></li>
+          <li><tick>30</tick><angle>0</angle><coronalFlap>-10</coronalFlap><easing>Sine</easing></li>
+          <li><tick>45</tick><angle>-4</angle><coronalFlap>-2</coronalFlap><easing>Sine</easing></li>
+          <li><tick>60</tick><angle>0</angle><coronalFlap>8</coronalFlap><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_head</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><easing>Sine</easing></li>
+          <li><tick>20</tick><angle>5</angle><easing>Sine</easing></li>
+          <li><tick>40</tick><angle>-5</angle><easing>Sine</easing></li>
+          <li><tick>60</tick><angle>0</angle><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+    </tracks>
+  </GiantCreatureFramework.GiantAnimDef>
+
+  <!-- Serafín Colosal - walk: root bob is legal only on the root (core) node. Loops at tick 40. -->
+  <GiantCreatureFramework.GiantAnimDef>
+    <defName>IG_Colossus_Anim_Walk</defName>
+    <label>Serafín Colosal - marcha</label>
+    <durationTicks>40</durationTicks>
+    <loop>true</loop>
+    <blendInTicks>6</blendInTicks>
+    <tracks>
+      <li>
+        <nodeId>ig_colossus_core</nodeId>
+        <keyframes>
+          <li><tick>0</tick><offset>(0, 0)</offset><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>10</tick><offset>(0, -0.14)</offset><sagittalPitch>2</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>20</tick><offset>(0, 0)</offset><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>30</tick><offset>(0, 0.14)</offset><sagittalPitch>-2</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>40</tick><offset>(0, 0)</offset><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_l</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>-6</angle><coronalFlap>-14</coronalFlap><easing>Sine</easing></li>
+          <li><tick>10</tick><angle>0</angle><coronalFlap>6</coronalFlap><easing>Sine</easing></li>
+          <li><tick>20</tick><angle>6</angle><coronalFlap>14</coronalFlap><easing>Sine</easing></li>
+          <li><tick>30</tick><angle>0</angle><coronalFlap>-6</coronalFlap><easing>Sine</easing></li>
+          <li><tick>40</tick><angle>-6</angle><coronalFlap>-14</coronalFlap><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_r</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>6</angle><coronalFlap>14</coronalFlap><easing>Sine</easing></li>
+          <li><tick>10</tick><angle>0</angle><coronalFlap>-6</coronalFlap><easing>Sine</easing></li>
+          <li><tick>20</tick><angle>-6</angle><coronalFlap>-14</coronalFlap><easing>Sine</easing></li>
+          <li><tick>30</tick><angle>0</angle><coronalFlap>6</coronalFlap><easing>Sine</easing></li>
+          <li><tick>40</tick><angle>6</angle><coronalFlap>14</coronalFlap><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_head</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>3</angle><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>20</tick><angle>-3</angle><sagittalPitch>3</sagittalPitch><easing>Sine</easing></li>
+          <li><tick>40</tick><angle>3</angle><sagittalPitch>0</sagittalPitch><easing>Sine</easing></li>
+        </keyframes>
+      </li>
+    </tracks>
+  </GiantCreatureFramework.GiantAnimDef>
+
+  <!-- Serafín Colosal - death: 40 ticks, one-shot, large visible collapse/fold. -->
+  <GiantCreatureFramework.GiantAnimDef>
+    <defName>IG_Colossus_Anim_Death</defName>
+    <label>Serafín Colosal - muerte</label>
+    <durationTicks>40</durationTicks>
+    <loop>false</loop>
+    <blendInTicks>4</blendInTicks>
+    <tracks>
+      <li>
+        <nodeId>ig_colossus_core</nodeId>
+        <keyframes>
+          <li><tick>0</tick><offset>(0, 0)</offset><angle>0</angle><sagittalPitch>0</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>10</tick><offset>(0.12, 0.05)</offset><angle>-8</angle><sagittalPitch>6</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>22</tick><offset>(0.55, 0.30)</offset><angle>-22</angle><sagittalPitch>22</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>40</tick><offset>(0.9, 0.45)</offset><angle>-38</angle><sagittalPitch>45</sagittalPitch><easing>EaseOutQuad</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_l</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><coronalFlap>-8</coronalFlap><sagittalPitch>0</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>10</tick><angle>-10</angle><coronalFlap>-26</coronalFlap><sagittalPitch>5</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>22</tick><angle>-28</angle><coronalFlap>-55</coronalFlap><sagittalPitch>18</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>40</tick><angle>-45</angle><coronalFlap>-88</coronalFlap><sagittalPitch>30</sagittalPitch><easing>EaseOutQuad</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_r</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><coronalFlap>8</coronalFlap><sagittalPitch>0</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>10</tick><angle>10</angle><coronalFlap>26</coronalFlap><sagittalPitch>5</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>22</tick><angle>28</angle><coronalFlap>55</coronalFlap><sagittalPitch>18</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>40</tick><angle>45</angle><coronalFlap>88</coronalFlap><sagittalPitch>30</sagittalPitch><easing>EaseOutQuad</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_head</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><sagittalPitch>0</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>10</tick><angle>6</angle><sagittalPitch>12</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>22</tick><angle>18</angle><sagittalPitch>35</sagittalPitch><easing>EaseInCubic</easing></li>
+          <li><tick>40</tick><angle>30</angle><sagittalPitch>55</sagittalPitch><easing>EaseOutQuad</easing></li>
+        </keyframes>
+      </li>
+    </tracks>
+  </GiantCreatureFramework.GiantAnimDef>
+
+  <!-- Serafín Colosal - melee wing slash. One-shot, no events (required for melee part attacks). -->
+  <GiantCreatureFramework.GiantAnimDef>
+    <defName>IG_Colossus_Anim_WingSlash</defName>
+    <label>Serafín Colosal - segada de ala</label>
+    <durationTicks>24</durationTicks>
+    <loop>false</loop>
+    <blendInTicks>2</blendInTicks>
+    <impactTick>12</impactTick>
+    <tracks>
+      <li>
+        <nodeId>ig_colossus_wing_l</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><coronalFlap>-10</coronalFlap><easing>EaseOutQuad</easing></li>
+          <li><tick>6</tick><angle>-48</angle><coronalFlap>-35</coronalFlap><easing>EaseInCubic</easing></li>
+          <li><tick>12</tick><angle>55</angle><coronalFlap>25</coronalFlap><easing>EaseOutQuad</easing></li>
+          <li><tick>18</tick><angle>30</angle><coronalFlap>10</coronalFlap><easing>SmoothStep</easing></li>
+          <li><tick>24</tick><angle>0</angle><coronalFlap>-10</coronalFlap><easing>SmoothStep</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_wing_r</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><coronalFlap>8</coronalFlap><easing>SmoothStep</easing></li>
+          <li><tick>12</tick><angle>8</angle><coronalFlap>18</coronalFlap><easing>SmoothStep</easing></li>
+          <li><tick>24</tick><angle>0</angle><coronalFlap>8</coronalFlap><easing>SmoothStep</easing></li>
+        </keyframes>
+      </li>
+      <li>
+        <nodeId>ig_colossus_head</nodeId>
+        <keyframes>
+          <li><tick>0</tick><angle>0</angle><easing>SmoothStep</easing></li>
+          <li><tick>12</tick><angle>10</angle><easing>SmoothStep</easing></li>
+          <li><tick>24</tick><angle>0</angle><easing>SmoothStep</easing></li>
+        </keyframes>
+      </li>
+    </tracks>
+  </GiantCreatureFramework.GiantAnimDef>
+
+</Defs>

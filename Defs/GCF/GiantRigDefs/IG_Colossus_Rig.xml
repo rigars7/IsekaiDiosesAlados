@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Serafín Colosal - original skeletal rig: one solid core, two canopy wings,
+    one canopy head. Pivots/sockets/strike points are expressed as UV coordinates
+    so they do not depend on the source image resolution.
+
+    TEXTURE NOTE: all texPaths below point to real, verified textures in the
+    installed Isekai Creatures mod. They are full creature sprites (1840x1453
+    and 645x521), not purpose-made 512x512 green-screen bone cutouts. The rig
+    will load, but a proper visual pass should replace them with 512x512
+    single-part textures before considering the creature art finished.
+  -->
+  <GiantCreatureFramework.GiantRigDef>
+    <defName>IG_Colossus_Rig</defName>
+    <label>rig del Serafín Colosal</label>
+
+    <portraitScaleFactor>0.22</portraitScaleFactor>
+    <walkCycleDistance>3.4</walkCycleDistance>
+    <runCycleDistance>4.2</runCycleDistance>
+
+    <idleAnim>IG_Colossus_Anim_Idle</idleAnim>
+    <walkAnim>IG_Colossus_Anim_Walk</walkAnim>
+    <runAnim>IG_Colossus_Anim_Walk</runAnim>
+    <deathAnim>IG_Colossus_Anim_Death</deathAnim>
+    <meleeAttackAnims>
+      <li>IG_Colossus_Anim_WingSlash</li>
+    </meleeAttackAnims>
+
+    <healthBarDef>GCF_HealthBar_TopBossClean</healthBarDef>
+    <healthBarTitleOverride>Serafín Colosal</healthBarTitleOverride>
+
+    <nodes>
+      <!-- CORE: the only CoreSolid node. Provides the real blocking footprint. -->
+      <li>
+        <nodeId>ig_colossus_core</nodeId>
+        <label>núcleo celestial</label>
+        <texPath>Things/Pawns/Archangel/Archangel_Large_body</texPath>
+        <drawSize>(8, 6)</drawSize>
+        <pivotUV>(0.5, 0.5)</pivotUV>
+        <localOffset>(0, 0)</localOffset>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>1.2</sagittalDropCells>
+        <layerOffset>0</layerOffset>
+        <linkedBodyPart>IG_Colossus_Torso</linkedBodyPart>
+        <hideWhenMissing>false</hideWhenMissing>
+        <contributesToHitbox>true</contributesToHitbox>
+        <contributesToCollision>true</contributesToCollision>
+        <collisionRole>CoreSolid</collisionRole>
+        <alphaThreshold>32</alphaThreshold>
+        <damageMultiplier>0.75</damageMultiplier>
+        <armorMultiplier>1.15</armorMultiplier>
+      </li>
+
+      <!-- LEFT WING: canopy + lift part, carries a melee part attack. -->
+      <li>
+        <nodeId>ig_colossus_wing_l</nodeId>
+        <label>ala izquierda</label>
+        <parentId>ig_colossus_core</parentId>
+        <texPath>Things/Pawns/Wyverns/Wyvern_Normal_Large_body_east</texPath>
+        <drawSize>(7, 5)</drawSize>
+        <pivotUV>(0.85, 0.5)</pivotUV>
+        <parentSocketUV>(0.18, 0.56)</parentSocketUV>
+        <localOffset>(-3.2, 0)</localOffset>
+        <baseAngle>-12</baseAngle>
+        <isCoronalFlapHinge>true</isCoronalFlapHinge>
+        <baseCoronalFlap>-8</baseCoronalFlap>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <layerOffset>1</layerOffset>
+        <linkedBodyPart>IG_Colossus_WingL</linkedBodyPart>
+        <contributesToHitbox>true</contributesToHitbox>
+        <contributesToCollision>false</contributesToCollision>
+        <collisionRole>Canopy</collisionRole>
+        <alphaThreshold>32</alphaThreshold>
+        <damageMultiplier>1.35</damageMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>IG_Colossus_WingCleave_L</attackId>
+            <label>corte de ala izquierda</label>
+            <kind>Melee</kind>
+            <warmupTime>0.9</warmupTime>
+            <cooldownTime>2.6</cooldownTime>
+            <damageDef>Cut</damageDef>
+            <power>95</power>
+            <armorPenetration>0.55</armorPenetration>
+            <range>4.6</range>
+            <minRange>0</minRange>
+            <arcReference>HullHeading</arcReference>
+            <sectorCenterDeg>-65</sectorCenterDeg>
+            <sectorHalfAngleDeg>50</sectorHalfAngleDeg>
+            <requireLineOfSight>true</requireLineOfSight>
+            <rangeOriginBoneId>ig_colossus_wing_l</rangeOriginBoneId>
+            <strikeUV>(0.1, 0.5)</strikeUV>
+            <useSoftWhipTip>false</useSoftWhipTip>
+            <cleaveRadius>2.2</cleaveRadius>
+            <cleaveDamageFactor>0.6</cleaveDamageFactor>
+            <knockbackDistance>2.4</knockbackDistance>
+            <stunTicks>30</stunTicks>
+            <selectionWeight>1</selectionWeight>
+            <attackAnim>IG_Colossus_Anim_WingSlash</attackAnim>
+          </li>
+        </partAttacks>
+      </li>
+
+      <!-- RIGHT WING: mirrored canopy + lift part, mirrored melee attack. -->
+      <li>
+        <nodeId>ig_colossus_wing_r</nodeId>
+        <label>ala derecha</label>
+        <parentId>ig_colossus_core</parentId>
+        <texPath>Things/Pawns/Wyverns/Wyvern_Normal_Large_body_east</texPath>
+        <drawSize>(7, 5)</drawSize>
+        <pivotUV>(0.15, 0.5)</pivotUV>
+        <parentSocketUV>(0.82, 0.56)</parentSocketUV>
+        <localOffset>(3.2, 0)</localOffset>
+        <baseAngle>12</baseAngle>
+        <isCoronalFlapHinge>true</isCoronalFlapHinge>
+        <baseCoronalFlap>8</baseCoronalFlap>
+        <isFlightLiftPart>true</isFlightLiftPart>
+        <layerOffset>1</layerOffset>
+        <linkedBodyPart>IG_Colossus_WingR</linkedBodyPart>
+        <contributesToHitbox>true</contributesToHitbox>
+        <contributesToCollision>false</contributesToCollision>
+        <collisionRole>Canopy</collisionRole>
+        <alphaThreshold>32</alphaThreshold>
+        <damageMultiplier>1.35</damageMultiplier>
+        <partAttacks>
+          <li>
+            <attackId>IG_Colossus_WingCleave_R</attackId>
+            <label>corte de ala derecha</label>
+            <kind>Melee</kind>
+            <warmupTime>0.9</warmupTime>
+            <cooldownTime>2.6</cooldownTime>
+            <damageDef>Cut</damageDef>
+            <power>95</power>
+            <armorPenetration>0.55</armorPenetration>
+            <range>4.6</range>
+            <minRange>0</minRange>
+            <arcReference>HullHeading</arcReference>
+            <sectorCenterDeg>65</sectorCenterDeg>
+            <sectorHalfAngleDeg>50</sectorHalfAngleDeg>
+            <requireLineOfSight>true</requireLineOfSight>
+            <rangeOriginBoneId>ig_colossus_wing_r</rangeOriginBoneId>
+            <strikeUV>(0.9, 0.5)</strikeUV>
+            <useSoftWhipTip>false</useSoftWhipTip>
+            <cleaveRadius>2.2</cleaveRadius>
+            <cleaveDamageFactor>0.6</cleaveDamageFactor>
+            <knockbackDistance>2.4</knockbackDistance>
+            <stunTicks>30</stunTicks>
+            <selectionWeight>1</selectionWeight>
+            <attackAnim>IG_Colossus_Anim_WingSlash</attackAnim>
+          </li>
+        </partAttacks>
+      </li>
+
+      <!-- HEAD: forward-reaching canopy (never a blocking CoreSolid node). -->
+      <li>
+        <nodeId>ig_colossus_head</nodeId>
+        <label>cabeza seráfica</label>
+        <parentId>ig_colossus_core</parentId>
+        <texPath>Things/Pawns/Archangel/Archangel_Large_body_south</texPath>
+        <drawSize>(3.2, 2.6)</drawSize>
+        <pivotUV>(0.5, 0.22)</pivotUV>
+        <parentSocketUV>(0.5, 0.86)</parentSocketUV>
+        <localOffset>(0, -2.6)</localOffset>
+        <baseAngle>0</baseAngle>
+        <sagittalDropCells>0.8</sagittalDropCells>
+        <layerOffset>2</layerOffset>
+        <linkedBodyPart>IG_Colossus_Head</linkedBodyPart>
+        <contributesToHitbox>true</contributesToHitbox>
+        <contributesToCollision>false</contributesToCollision>
+        <collisionRole>Canopy</collisionRole>
+        <alphaThreshold>32</alphaThreshold>
+        <aimAtTargetWeight>0.35</aimAtTargetWeight>
+        <aimMaxAngle>30</aimMaxAngle>
+        <damageMultiplier>2</damageMultiplier>
+        <lethalWhenDestroyed>true</lethalWhenDestroyed>
+      </li>
+    </nodes>
+  </GiantCreatureFramework.GiantRigDef>
+
+</Defs>

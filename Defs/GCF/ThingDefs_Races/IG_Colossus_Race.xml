@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Serafín Colosal - race host. Rendering is fully driven by the shared GCF
+    skeletal render tree plus IG_Colossus_Rig; melee is driven by part attacks,
+    so the legacy <tools> list is deliberately empty.
+  -->
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>IG_Colossus_Race</defName>
+    <label>Serafín Colosal</label>
+    <description>Un coloso alado de luz y plumas de ámbar. Sus alas pueden segar filas enteras y su sola presencia extingue la voluntad de resistir.</description>
+
+    <statBases>
+      <MoveSpeed>4.6</MoveSpeed>
+      <MarketValue>120000</MarketValue>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.88</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.85</ArmorRating_Heat>
+      <PsychicSensitivity>0.25</PsychicSensitivity>
+      <ToxicResistance>1.0</ToxicResistance>
+      <Wildness>1.0</Wildness>
+      <ComfyTemperatureMin>-120</ComfyTemperatureMin>
+      <ComfyTemperatureMax>140</ComfyTemperatureMax>
+    </statBases>
+
+    <race>
+      <body>IG_Colossus_Body</body>
+      <renderTree>GCF_GiantSkeletalRenderTree</renderTree>
+      <foodType>None</foodType>
+      <intelligence>Animal</intelligence>
+      <fleshType>Normal</fleshType>
+      <hasGenders>false</hasGenders>
+      <needsRest>false</needsRest>
+      <baseHungerRate>0</baseHungerRate>
+      <baseBodySize>6.5</baseBodySize>
+      <baseHealthScale>32</baseHealthScale>
+      <lifeExpectancy>5000</lifeExpectancy>
+      <canBecomeShambler>false</canBecomeShambler>
+      <manhunterOnDamageChance>1.0</manhunterOnDamageChance>
+      <manhunterOnTameFailChance>1.0</manhunterOnTameFailChance>
+      <petness>0</petness>
+      <trainability>None</trainability>
+    </race>
+
+    <comps>
+      <li Class="GiantCreatureFramework.CompProperties_GiantRig">
+        <rigDef>IG_Colossus_Rig</rigDef>
+      </li>
+    </comps>
+
+    <!-- No vanilla attack tools: every strike comes from BoneNodeDef.partAttacks. -->
+    <tools Inherit="False" />
+  </ThingDef>
+
+</Defs>

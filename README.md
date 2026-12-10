@@ -1,6 +1,6 @@
 # ISEKAI DIOSES ALADOS
 
-**Versión: 1.3** (`About.xml` = 1.3, DLL `AssemblyVersion` = 1.3.0.0).
+**Versión: 1.4** (`About.xml` = 1.4, DLL `AssemblyVersion` = 1.4.0.0).
 
 **10 jefes finales alados de poder creciente para RimWorld 1.7**, construidos sobre Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons y Mana Odyssey. Compatible con RimWorld Multiplayer.
 
@@ -12,6 +12,7 @@
 
 ## Historial de versiones
 
+- **1.4** – Primer jefe creado con **Giant Creature Framework**: **Serafín Colosal** (`IG_Colossus`), con esqueleto de 4 nodos, animaciones, barra de jefe GCF y ataques de ala. Se puede generar desde el spawner de desarrollo (`showInDebugSpawner=true`); `combatPower=16000` lo hace elegible como world boss de Isekai.
 - **1.3** – **Giant Creature Framework** añadido como dependencia obligatoria. A partir de esta versión, los jefes nuevos se crearán con GCF (rigs multiparte, fases, barras de vida de jefe, partes y armas); los 10 dioses actuales siguen usando la base de Isekai hasta su migración.
 - **1.2** – La siguiente misión se entrega **inmediatamente** al matar al dios (antes esperaba 7 días). Si una oferta falla o expira sin kill, se reoferta el mismo dios a los 7 días.
 - **1.1** – Botín en tres capas (reliquias + `IsekaiQuestNarrative.GenerateLoot` + cofres), registro del arma legendaria en `IsekaiWeaponDrops.Table`, `Hediff` de Ascensión con `statFactors` de Mana Odyssey e idioma en `Languages/`.

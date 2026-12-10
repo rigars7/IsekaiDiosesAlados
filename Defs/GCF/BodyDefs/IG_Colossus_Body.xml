@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Serafín Colosal - original anatomy designed for the Giant Creature Framework.
+    These BodyPartDefs are the targets of the rig nodes' linkedBodyPart fields.
+    The torso carries the manipulation/movement cores; the head carries the
+    consciousness and sense sources; each wing is an independently damageable limb.
+  -->
+
+  <BodyPartDef>
+    <defName>IG_Colossus_Torso</defName>
+    <label>tronco celestial</label>
+    <hitPoints>420</hitPoints>
+    <skinCovered>true</skinCovered>
+    <tags>
+      <li>MovingLimbCore</li>
+      <li>ManipulationLimbCore</li>
+    </tags>
+    <executionPartPriority>500</executionPartPriority>
+  </BodyPartDef>
+
+  <BodyPartDef>
+    <defName>IG_Colossus_Head</defName>
+    <label>cabeza seráfica</label>
+    <hitPoints>180</hitPoints>
+    <bleedRate>6</bleedRate>
+    <skinCovered>false</skinCovered>
+    <tags>
+      <li>ConsciousnessSource</li>
+      <li>SightSource</li>
+      <li>HearingSource</li>
+      <li>EatingSource</li>
+      <li>BreathingSource</li>
+      <li>BloodPumpingSource</li>
+      <li>BloodFiltrationSource</li>
+      <li>MetabolismSource</li>
+    </tags>
+  </BodyPartDef>
+
+  <BodyPartDef>
+    <defName>IG_Colossus_WingL</defName>
+    <label>ala izquierda</label>
+    <hitPoints>220</hitPoints>
+    <skinCovered>true</skinCovered>
+  </BodyPartDef>
+
+  <BodyPartDef>
+    <defName>IG_Colossus_WingR</defName>
+    <label>ala derecha</label>
+    <hitPoints>220</hitPoints>
+    <skinCovered>true</skinCovered>
+  </BodyPartDef>
+
+  <BodyDef>
+    <defName>IG_Colossus_Body</defName>
+    <label>cuerpo del Serafín Colosal</label>
+    <corePart>
+      <def>IG_Colossus_Torso</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>IG_Colossus_Head</def>
+          <coverage>0.10</coverage>
+          <height>Top</height>
+          <depth>Outside</depth>
+        </li>
+        <li>
+          <def>IG_Colossus_WingL</def>
+          <coverage>0.11</coverage>
+          <height>Top</height>
+          <depth>Outside</depth>
+        </li>
+        <li>
+          <def>IG_Colossus_WingR</def>
+          <coverage>0.11</coverage>
+          <height>Top</height>
+          <depth>Outside</depth>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+
+</Defs>

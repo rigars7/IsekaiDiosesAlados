@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Top-level GCF definition tying the three parts of the Serafín Colosal together. -->
+  <GiantCreatureFramework.GiantCreatureDef>
+    <defName>IG_Colossus_Creature</defName>
+    <label>Serafín Colosal</label>
+    <raceDef>IG_Colossus_Race</raceDef>
+    <pawnKindDef>IG_Colossus_Kind</pawnKindDef>
+    <rigDef>IG_Colossus_Rig</rigDef>
+    <blockCrossWallTargetLock>true</blockCrossWallTargetLock>
+  </GiantCreatureFramework.GiantCreatureDef>
+
+</Defs>

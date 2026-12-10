@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>IG_Colossus_Kind</defName>
+    <label>Serafín Colosal</label>
+    <race>IG_Colossus_Race</race>
+    <combatPower>16000</combatPower>
+    <isBoss>true</isBoss>
+    <showInDebugSpawner>true</showInDebugSpawner>
+    <wildGroupSize>1~1</wildGroupSize>
+    <ecoSystemWeight>0.001</ecoSystemWeight>
+    <minGenerationAge>0</minGenerationAge>
+    <maxGenerationAge>5000</maxGenerationAge>
+    <!-- UI / fallback graphic only. On-map visuals come from the GCF skeletal render tree.
+         Texture path verified to exist in the installed Isekai Creatures mod. -->
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawns/Archangel/Archangel_Large_body</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>(11.72, 9.25)</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+</Defs>
