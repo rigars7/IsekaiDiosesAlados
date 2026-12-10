@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- Dioses alados: razas crecientes basadas en el ArcÃ¡ngel de Isekai Creatures. Hereda RaceMagic (Light). -->
+  <!-- Dioses alados: razas crecientes basadas en el Arcángel de Isekai Creatures. Hereda RaceMagic (Light). -->
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_1</defName>
+    <defName>IsekaiGod_Race_One</defName>
     <label>dios alado 1</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>75000</MarketValue>
@@ -31,9 +31,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_2</defName>
+    <defName>IsekaiGod_Race_Two</defName>
     <label>dios alado 2</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>100000</MarketValue>
@@ -60,9 +60,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_3</defName>
+    <defName>IsekaiGod_Race_Three</defName>
     <label>dios alado 3</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>125000</MarketValue>
@@ -89,9 +89,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_4</defName>
+    <defName>IsekaiGod_Race_Four</defName>
     <label>dios alado 4</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>150000</MarketValue>
@@ -118,9 +118,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_5</defName>
+    <defName>IsekaiGod_Race_Five</defName>
     <label>dios alado 5</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>175000</MarketValue>
@@ -147,9 +147,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_6</defName>
+    <defName>IsekaiGod_Race_Six</defName>
     <label>dios alado 6</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>200000</MarketValue>
@@ -176,9 +176,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_7</defName>
+    <defName>IsekaiGod_Race_Seven</defName>
     <label>dios alado 7</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>225000</MarketValue>
@@ -205,9 +205,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_8</defName>
+    <defName>IsekaiGod_Race_Eight</defName>
     <label>dios alado 8</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>250000</MarketValue>
@@ -234,9 +234,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_9</defName>
+    <defName>IsekaiGod_Race_Nine</defName>
     <label>dios alado 9</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>275000</MarketValue>
@@ -263,9 +263,9 @@
     </comps>
   </ThingDef>
   <ThingDef ParentName="IsekaiArchangel_RaceBase">
-    <defName>IsekaiGod_Race_10</defName>
+    <defName>IsekaiGod_Race_Ten</defName>
     <label>dios alado 10</label>
-    <description>Un ser de alas enormes y magia de nivel mÃ¡ximo. Cada eslabÃ³n de la cadena es mÃ¡s fuerte que el anterior.</description>
+    <description>Un ser de alas enormes y magia de nivel máximo. Cada eslabón de la cadena es más fuerte que el anterior.</description>
     <statBases>
       <MoveSpeed>5.0</MoveSpeed>
       <MarketValue>300000</MarketValue>

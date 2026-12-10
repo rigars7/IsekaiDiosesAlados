@@ -1,6 +1,4 @@
-ISEKAI DIOSES ALADOS v2.0.0 - 10 jefes finales (RimWorld 1.7)
-
-IDENTIFICACION: About.xml modVersion=2.0.0 / DLL AssemblyVersion=2.0.0.0
+ISEKAI DIOSES ALADOS - 10 jefes finales (RimWorld 1.7)
 
 CONTENIDO
 - 10 dioses alados crecientes (Ángel Caído -> Dios Supremo), basados en el Arcángel de Isekai Creatures.
@@ -11,6 +9,10 @@ CONTENIDO
 - Quest de sitio en el mapa mundial creada con el sistema propio de Isekai.
 - Primera quest disponible desde el día 1, sin vencimiento hasta que la aceptes.
 - Después de cada victoria, la siguiente aparece 7 días después (14 días para aceptarla).
+  Si una oferta termina sin que el dios muera, se vuelve a ofrecer el mismo.
+- ASCENSIÓN: cada dios que mates fortalece a los siguientes (potencia, daño mágico, maná,
+  velocidad de lanzamiento y enfriamientos de Mana Odyssey). Editable en Defs\Hediffs.
+- Cada dios suelta además un lote del botín de Isekai Creatures y puede soltar su arma legendaria.
 - Textos en español.
 - Compatible con RimWorld Multiplayer: la cadena y las quests se crean SOLO en el host;
   los spawns y el botín usan caminos vanilla que MP ya sincroniza.
@@ -28,5 +30,5 @@ Debería aparecer: [Isekai Dioses Alados] 10 dioses registrados; cadena de quest
 Si algo falla, busca [Isekai Dioses Alados] en Player.log y pégalo aquí.
 
 FUENTE
-El código está en Source\. El DLL ya está compilado en Assemblies\ (0 errores, 0 advertencias).
+El código está en Source\. Hay que recompilar el DLL antes de usarlo: dotnet build Source\IsekaiDiosesAlados.csproj
 Los archivos de Source\ref\ solo sirven para recompilar; no hace falta copiarlos aparte.

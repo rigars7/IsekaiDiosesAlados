@@ -1,10 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_1</defName>
-    <label>Ãngel CaÃ­do</label>
-    <race>IsekaiGod_Race_1</race>
-    <isBoss>true</isBoss>`n    <combatPower>3700</combatPower>
+    <defName>IsekaiGod_Kind_One</defName>
+    <label>Ángel Caído</label>
+    <race>IsekaiGod_Race_One</race>
+    <isBoss>true</isBoss>
+    <combatPower>3700</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -16,10 +17,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_2</defName>
-    <label>SerafÃ­n</label>
-    <race>IsekaiGod_Race_2</race>
-    <isBoss>true</isBoss>`n    <combatPower>4600</combatPower>
+    <defName>IsekaiGod_Kind_Two</defName>
+    <label>Serafín</label>
+    <race>IsekaiGod_Race_Two</race>
+    <isBoss>true</isBoss>
+    <combatPower>4600</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -31,10 +33,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_3</defName>
-    <label>QuerubÃ­n</label>
-    <race>IsekaiGod_Race_3</race>
-    <isBoss>true</isBoss>`n    <combatPower>5500</combatPower>
+    <defName>IsekaiGod_Kind_Three</defName>
+    <label>Querubín</label>
+    <race>IsekaiGod_Race_Three</race>
+    <isBoss>true</isBoss>
+    <combatPower>5500</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -46,10 +49,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_4</defName>
-    <label>ArcÃ¡ngel</label>
-    <race>IsekaiGod_Race_4</race>
-    <isBoss>true</isBoss>`n    <combatPower>6400</combatPower>
+    <defName>IsekaiGod_Kind_Four</defName>
+    <label>Arcángel</label>
+    <race>IsekaiGod_Race_Four</race>
+    <isBoss>true</isBoss>
+    <combatPower>6400</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -61,10 +65,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_5</defName>
+    <defName>IsekaiGod_Kind_Five</defName>
     <label>Dominio</label>
-    <race>IsekaiGod_Race_5</race>
-    <isBoss>true</isBoss>`n    <combatPower>7300</combatPower>
+    <race>IsekaiGod_Race_Five</race>
+    <isBoss>true</isBoss>
+    <combatPower>7300</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -76,10 +81,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_6</defName>
+    <defName>IsekaiGod_Kind_Six</defName>
     <label>Virtud</label>
-    <race>IsekaiGod_Race_6</race>
-    <isBoss>true</isBoss>`n    <combatPower>8200</combatPower>
+    <race>IsekaiGod_Race_Six</race>
+    <isBoss>true</isBoss>
+    <combatPower>8200</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -91,10 +97,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_7</defName>
+    <defName>IsekaiGod_Kind_Seven</defName>
     <label>Potestad</label>
-    <race>IsekaiGod_Race_7</race>
-    <isBoss>true</isBoss>`n    <combatPower>9100</combatPower>
+    <race>IsekaiGod_Race_Seven</race>
+    <isBoss>true</isBoss>
+    <combatPower>9100</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -106,10 +113,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_8</defName>
+    <defName>IsekaiGod_Kind_Eight</defName>
     <label>Principado</label>
-    <race>IsekaiGod_Race_8</race>
-    <isBoss>true</isBoss>`n    <combatPower>10000</combatPower>
+    <race>IsekaiGod_Race_Eight</race>
+    <isBoss>true</isBoss>
+    <combatPower>10000</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -121,10 +129,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_9</defName>
+    <defName>IsekaiGod_Kind_Nine</defName>
     <label>Trono</label>
-    <race>IsekaiGod_Race_9</race>
-    <isBoss>true</isBoss>`n    <combatPower>10900</combatPower>
+    <race>IsekaiGod_Race_Nine</race>
+    <isBoss>true</isBoss>
+    <combatPower>10900</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>
@@ -136,10 +145,11 @@
     </lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="IsekaiArchangel_KindBase">
-    <defName>IsekaiGod_Kind_10</defName>
+    <defName>IsekaiGod_Kind_Ten</defName>
     <label>Dios Supremo</label>
-    <race>IsekaiGod_Race_10</race>
-    <isBoss>true</isBoss>`n    <combatPower>11800</combatPower>
+    <race>IsekaiGod_Race_Ten</race>
+    <isBoss>true</isBoss>
+    <combatPower>11800</combatPower>
     <wildGroupSize>1~1</wildGroupSize>
     <lifeStages>
       <li><bodyGraphicData>

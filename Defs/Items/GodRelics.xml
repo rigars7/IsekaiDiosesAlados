@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T1</defName>
+    <defName>IsekaiGodRelic_Melee_TierOne</defName>
     <label>[Nation] Espada de dios 1</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Archangel_Greatsword--sword</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -16,14 +16,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T1</defName>
+    <defName>IsekaiGodProjectile_TierOne</defName>
     <label>rayo divino 1</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>70</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.815</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T1</defName>
+    <defName>IsekaiGodRelic_Ranged_TierOne</defName>
     <label>[Nation] Arco de dios 1</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Mist_Call--rifle</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -32,14 +32,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T1</defaultProjectile><warmupTime>1.2</warmupTime><range>32</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierOne</defaultProjectile><warmupTime>1.2</warmupTime><range>32</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T1</defName>
+    <defName>IsekaiGodRelic_Mage_TierOne</defName>
     <label>[Nation] Anillo de dios 1</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_RingOfPassage</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>8000</MarketValue><Mass>0.05</Mass></statBases>
@@ -52,9 +52,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T1</defName>
+    <defName>IsekaiGodRelic_Amulet_TierOne</defName>
     <label>[Nation] Collar de dios 1</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_AegisAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>8000</MarketValue><Mass>0.1</Mass></statBases>
@@ -62,7 +62,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T2</defName>
+    <defName>IsekaiGodRelic_Melee_TierTwo</defName>
     <label>[Nation] Espada de dios 2</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Calamity_Talon--sword</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -77,14 +77,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T2</defName>
+    <defName>IsekaiGodProjectile_TierTwo</defName>
     <label>rayo divino 2</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>100</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.83</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T2</defName>
+    <defName>IsekaiGodRelic_Ranged_TierTwo</defName>
     <label>[Nation] Arco de dios 2</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/True_Dragon--bow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -93,14 +93,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T2</defaultProjectile><warmupTime>1.2</warmupTime><range>34</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierTwo</defaultProjectile><warmupTime>1.2</warmupTime><range>34</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T2</defName>
+    <defName>IsekaiGodRelic_Mage_TierTwo</defName>
     <label>[Nation] Anillo de dios 2</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_WardensRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>12000</MarketValue><Mass>0.05</Mass></statBases>
@@ -113,9 +113,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T2</defName>
+    <defName>IsekaiGodRelic_Amulet_TierTwo</defName>
     <label>[Nation] Collar de dios 2</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_IronskinAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>12000</MarketValue><Mass>0.1</Mass></statBases>
@@ -123,7 +123,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T3</defName>
+    <defName>IsekaiGodRelic_Melee_TierThree</defName>
     <label>[Nation] Espada de dios 3</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/UpperMinotaur_Revenge--battleaxe</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -138,14 +138,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T3</defName>
+    <defName>IsekaiGodProjectile_TierThree</defName>
     <label>rayo divino 3</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>130</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.845</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T3</defName>
+    <defName>IsekaiGodRelic_Ranged_TierThree</defName>
     <label>[Nation] Arco de dios 3</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Ancient_Dragon--bow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -154,14 +154,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T3</defaultProjectile><warmupTime>1.2</warmupTime><range>36</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierThree</defaultProjectile><warmupTime>1.2</warmupTime><range>36</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T3</defName>
+    <defName>IsekaiGodRelic_Mage_TierThree</defName>
     <label>[Nation] Anillo de dios 3</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_HealersRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>16000</MarketValue><Mass>0.05</Mass></statBases>
@@ -174,9 +174,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T3</defName>
+    <defName>IsekaiGodRelic_Amulet_TierThree</defName>
     <label>[Nation] Collar de dios 3</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_PhoenixAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>16000</MarketValue><Mass>0.1</Mass></statBases>
@@ -184,7 +184,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T4</defName>
+    <defName>IsekaiGodRelic_Melee_TierFour</defName>
     <label>[Nation] Espada de dios 4</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Valkyrie_Lance--lance</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -199,14 +199,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T4</defName>
+    <defName>IsekaiGodProjectile_TierFour</defName>
     <label>rayo divino 4</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>160</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.86</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T4</defName>
+    <defName>IsekaiGodRelic_Ranged_TierFour</defName>
     <label>[Nation] Arco de dios 4</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Mist_Call--rifle</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -215,14 +215,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T4</defaultProjectile><warmupTime>1.2</warmupTime><range>38</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierFour</defaultProjectile><warmupTime>1.2</warmupTime><range>38</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T4</defName>
+    <defName>IsekaiGodRelic_Mage_TierFour</defName>
     <label>[Nation] Anillo de dios 4</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_EmberRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>20000</MarketValue><Mass>0.05</Mass></statBases>
@@ -235,9 +235,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T4</defName>
+    <defName>IsekaiGodRelic_Amulet_TierFour</defName>
     <label>[Nation] Collar de dios 4</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_HeartOfBlood</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>20000</MarketValue><Mass>0.1</Mass></statBases>
@@ -245,7 +245,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T5</defName>
+    <defName>IsekaiGodRelic_Melee_TierFive</defName>
     <label>[Nation] Espada de dios 5</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Ogre_Menace--mace</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -260,14 +260,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T5</defName>
+    <defName>IsekaiGodProjectile_TierFive</defName>
     <label>rayo divino 5</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>190</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.875</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T5</defName>
+    <defName>IsekaiGodRelic_Ranged_TierFive</defName>
     <label>[Nation] Arco de dios 5</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/True_Dragon--bow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -276,14 +276,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T5</defaultProjectile><warmupTime>1.2</warmupTime><range>40</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierFive</defaultProjectile><warmupTime>1.2</warmupTime><range>40</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T5</defName>
+    <defName>IsekaiGodRelic_Mage_TierFive</defName>
     <label>[Nation] Anillo de dios 5</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_RingOfFarSight</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>24000</MarketValue><Mass>0.05</Mass></statBases>
@@ -296,9 +296,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T5</defName>
+    <defName>IsekaiGodRelic_Amulet_TierFive</defName>
     <label>[Nation] Collar de dios 5</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_ClockworkLocket</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>24000</MarketValue><Mass>0.1</Mass></statBases>
@@ -306,7 +306,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T6</defName>
+    <defName>IsekaiGodRelic_Melee_TierSix</defName>
     <label>[Nation] Espada de dios 6</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Archangel_Greatsword--sword</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -321,14 +321,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T6</defName>
+    <defName>IsekaiGodProjectile_TierSix</defName>
     <label>rayo divino 6</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>220</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.89</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T6</defName>
+    <defName>IsekaiGodRelic_Ranged_TierSix</defName>
     <label>[Nation] Arco de dios 6</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Ancient_Dragon--bow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -337,14 +337,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T6</defaultProjectile><warmupTime>1.2</warmupTime><range>42</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierSix</defaultProjectile><warmupTime>1.2</warmupTime><range>42</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T6</defName>
+    <defName>IsekaiGodRelic_Mage_TierSix</defName>
     <label>[Nation] Anillo de dios 6</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_FrostRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>28000</MarketValue><Mass>0.05</Mass></statBases>
@@ -357,9 +357,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T6</defName>
+    <defName>IsekaiGodRelic_Amulet_TierSix</defName>
     <label>[Nation] Collar de dios 6</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_MoonlitPendant</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>28000</MarketValue><Mass>0.1</Mass></statBases>
@@ -367,7 +367,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T7</defName>
+    <defName>IsekaiGodRelic_Melee_TierSeven</defName>
     <label>[Nation] Espada de dios 7</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Calamity_Talon--sword</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -382,14 +382,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T7</defName>
+    <defName>IsekaiGodProjectile_TierSeven</defName>
     <label>rayo divino 7</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>250</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.905</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T7</defName>
+    <defName>IsekaiGodRelic_Ranged_TierSeven</defName>
     <label>[Nation] Arco de dios 7</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Mist_Call--rifle</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -398,14 +398,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T7</defaultProjectile><warmupTime>1.2</warmupTime><range>44</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierSeven</defaultProjectile><warmupTime>1.2</warmupTime><range>44</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T7</defName>
+    <defName>IsekaiGodRelic_Mage_TierSeven</defName>
     <label>[Nation] Anillo de dios 7</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_AegisAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>32000</MarketValue><Mass>0.05</Mass></statBases>
@@ -418,9 +418,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T7</defName>
+    <defName>IsekaiGodRelic_Amulet_TierSeven</defName>
     <label>[Nation] Collar de dios 7</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_RingOfPassage</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>32000</MarketValue><Mass>0.1</Mass></statBases>
@@ -428,7 +428,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T8</defName>
+    <defName>IsekaiGodRelic_Melee_TierEight</defName>
     <label>[Nation] Espada de dios 8</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/UpperMinotaur_Revenge--battleaxe</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -443,14 +443,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T8</defName>
+    <defName>IsekaiGodProjectile_TierEight</defName>
     <label>rayo divino 8</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>280</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.92</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T8</defName>
+    <defName>IsekaiGodRelic_Ranged_TierEight</defName>
     <label>[Nation] Arco de dios 8</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/True_Dragon--bow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -459,14 +459,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T8</defaultProjectile><warmupTime>1.2</warmupTime><range>46</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierEight</defaultProjectile><warmupTime>1.2</warmupTime><range>46</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T8</defName>
+    <defName>IsekaiGodRelic_Mage_TierEight</defName>
     <label>[Nation] Anillo de dios 8</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_IronskinAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>36000</MarketValue><Mass>0.05</Mass></statBases>
@@ -479,9 +479,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T8</defName>
+    <defName>IsekaiGodRelic_Amulet_TierEight</defName>
     <label>[Nation] Collar de dios 8</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_WardensRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>36000</MarketValue><Mass>0.1</Mass></statBases>
@@ -489,7 +489,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T9</defName>
+    <defName>IsekaiGodRelic_Melee_TierNine</defName>
     <label>[Nation] Espada de dios 9</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Valkyrie_Lance--lance</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -504,14 +504,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T9</defName>
+    <defName>IsekaiGodProjectile_TierNine</defName>
     <label>rayo divino 9</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>310</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.935</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T9</defName>
+    <defName>IsekaiGodRelic_Ranged_TierNine</defName>
     <label>[Nation] Arco de dios 9</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Ancient_Dragon--bow</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -520,14 +520,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T9</defaultProjectile><warmupTime>1.2</warmupTime><range>48</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierNine</defaultProjectile><warmupTime>1.2</warmupTime><range>48</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T9</defName>
+    <defName>IsekaiGodRelic_Mage_TierNine</defName>
     <label>[Nation] Anillo de dios 9</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_PhoenixAmulet</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>40000</MarketValue><Mass>0.05</Mass></statBases>
@@ -540,9 +540,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T9</defName>
+    <defName>IsekaiGodRelic_Amulet_TierNine</defName>
     <label>[Nation] Collar de dios 9</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_HealersRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>40000</MarketValue><Mass>0.1</Mass></statBases>
@@ -550,7 +550,7 @@
     <apparel><bodyPartGroups><li>Neck</li></bodyPartGroups><layers><li>MO_Amulet</li></layers></apparel>
   </ThingDef>
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Melee_T10</defName>
+    <defName>IsekaiGodRelic_Melee_TierTen</defName>
     <label>[Nation] Espada de dios 10</label>
     <description>Reliquia forjada por un dios alado. Corta arma y carne sin resistencia.</description>
     <graphicData><texPath>Things/Weapons/Ogre_Menace--mace</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -565,14 +565,14 @@
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
-    <defName>IsekaiGodProjectile_T10</defName>
+    <defName>IsekaiGodProjectile_TierTen</defName>
     <label>rayo divino 10</label>
     <graphicData><texPath>Things/Projectile/Bullet_Small</texPath><graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType></graphicData>
     <projectile><damageDef>Bomb</damageDef><damageAmountBase>340</damageAmountBase><stoppingPower>3.0</stoppingPower><armorPenetrationBase>0.95</armorPenetrationBase><speed>110</speed></projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseWeapon">
-    <defName>IsekaiGodRelic_Ranged_T10</defName>
+    <defName>IsekaiGodRelic_Ranged_TierTen</defName>
     <label>[Nation] Arco de dios 10</label>
     <description>Arma a distancia de un dios alado: dispara rayos que atraviesan armadura.</description>
     <graphicData><texPath>Things/Weapons/Mist_Call--rifle</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>1.3</drawSize></graphicData>
@@ -581,14 +581,14 @@
     <weaponClasses><li>Ranged</li></weaponClasses>
     <weaponTags><li>IsekaiCreatureArtifact</li></weaponTags>
     <tradeTags><li>ExoticMisc</li></tradeTags><thingCategories><li>WeaponsRanged</li></thingCategories>
-    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_T10</defaultProjectile><warmupTime>1.2</warmupTime><range>50</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
+    <verbs><li><verbClass>Verb_Shoot</verbClass><hasStandardCommand>true</hasStandardCommand><defaultProjectile>IsekaiGodProjectile_TierTen</defaultProjectile><warmupTime>1.2</warmupTime><range>50</range><soundCast>Shot_SniperRifle</soundCast><muzzleFlashScale>8</muzzleFlashScale></li></verbs>
     <tools><li><label>carga</label><capacities><li>Blunt</li></capacities><power>12</power><cooldownTime>2.0</cooldownTime></li></tools>
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Mage_T10</defName>
+    <defName>IsekaiGodRelic_Mage_TierTen</defName>
     <label>[Nation] Anillo de dios 10</label>
-    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabÃ³n sin ser mago.</description>
+    <description>Un anillo de los dioses alados. Permite lanzar el hechizo de mayor nivel de su eslabón sin ser mago.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_HeartOfBlood</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.55,0.55)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>44000</MarketValue><Mass>0.05</Mass></statBases>
@@ -601,9 +601,9 @@
   </ThingDef>
 
   <ThingDef ParentName="MO_ArtefactJewelBase">
-    <defName>IsekaiGodRelic_Amulet_T10</defName>
+    <defName>IsekaiGodRelic_Amulet_TierTen</defName>
     <label>[Nation] Collar de dios 10</label>
-    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daÃ±o.</description>
+    <description>Collar de los dioses alados. Refuerza al portador contra todo tipo de daño.</description>
     <graphicData><texPath>Things/Item/Equipment/Jewels/MO_Artefact_EmberRing</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(0.6,0.6)</drawSize></graphicData>
     <tradeTags><li>MO_ArtefactCharmed</li><li>IsekaiCreatureArtifact</li></tradeTags>
     <statBases><MarketValue>44000</MarketValue><Mass>0.1</Mass></statBases>

@@ -30,7 +30,7 @@ public static class SpawnGuard
             {
                 if (part is not QuestPart_IsekaiWorldHunt hunt || hunt.creatureKind == null) continue;
                 string name = hunt.creatureKind.defName;
-                if (!Startup.KindNames.Contains(name)) continue;
+                if (Startup.IndexOfKind(name) < 0) continue;
 
                 if (__instance.mapPawns.AllPawnsSpawned.Any(p => p.def == hunt.creatureKind.race)) continue;
 

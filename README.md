@@ -1,13 +1,6 @@
 # ISEKAI DIOSES ALADOS
 
-**Versión: 2.0.0** (`About.xml`, `AssemblyVersion` y `FileVersion` del DLL coinciden).
-
 **10 jefes finales alados de poder creciente para RimWorld 1.7**, construidos sobre Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons y Mana Odyssey. Compatible con RimWorld Multiplayer.
-
-## Historial de versiones
-
-- **2.0.0** – Cadena de misiones corregida (usa `Pawn.kindDef`), respaldo de spawn en el sitio, botín al morir, instalación del componente en partidas ya cargadas, 10 dioses como `isBoss` con vida ×10 creciente, hechizos Light completos (Prismatic Cage, Sunburst, Sword of Heaven, Advent, Mana Domain: Elysium) y alcance ampliado por nivel.
-- **1.0** – Versión inicial (sin probar): quests, jefes y botín por clase.
 
 ![Dios alado (arte base del Arcángel de Isekai Creatures)](docs/images/god_archangel.png)
 
@@ -20,9 +13,22 @@
 Una cadena de diez encounters. Cada dios es más grande, más resistente y lanza magia de mayor nivel que el anterior. Todos tienen **ataque de área de gran radio** y armadura Alta: pensados para ser un desafío de final de juego, no carne de cañón.
 
 - **Razas**: derivadas de `IsekaiArchangel_RaceBase`, por lo que heredan `RaceMagic` de Mana Odyssey (afinidad Light) y son magos incluso sin serlo.
-- **Rangos**: registrados en código como **SSS** (dioses 1-8) y **Nation** (dioses 9-10) mediante `AuthoredCreatureRanks.Register`.
+- **Rangos**: registrados en código como **SSS** (dioses 1-7) y **Nation** (dioses 8-10) mediante `AuthoredCreatureRanks.Register`.
 - **Ataques**: espada celestial + lanza de luz, y un `CompProperties_AoeStrike` con radio `7 + nivel` y daño `60 + 22 × nivel`.
-- **Evento**: quest de cacería de sitio en el mapa mundial, creada por el worker propio de Isekai. La primera está disponible desde el día 1, **sin vencimiento** hasta que la aceptes. Tras matar a un dios, la siguiente aparece **7 días después**, con 14 días para aceptarla.
+- **Evento**: quest de cacería de sitio en el mapa mundial, creada por el worker propio de Isekai. La primera está disponible desde el día 1, **sin vencimiento** hasta que la aceptes. Tras matar a un dios, la siguiente aparece **7 días después**, con 14 días para aceptarla. Si una oferta termina sin que el dios muera (vence, se pierde el sitio o caen tus colonos), **se vuelve a ofrecer el mismo dios** a los 7 días: la cadena solo avanza con una muerte.
+
+## Ascensión: la dificultad sube con cada dios caído
+
+Cada dios nace con el hediff `IsekaiGod_Ascension`, con severidad `1 + dioses ya muertos`. Sus etapas (`Defs/Hediffs/GodAscension.xml`) multiplican los stats propios de Mana Odyssey, que su sistema de magia lee por la vía normal de RimWorld:
+
+| Dioses muertos | Potencia | Daño mágico | Reserva / regen. de maná | Vel. de lanzamiento | Enfriamiento | Coste de maná | Poder de invocación |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 (dios 1) | ×1,00 | ×1,00 | ×1,00 | ×1,00 | ×1,00 | ×1,00 | ×1,00 |
+| 3 (dios 4) | ×1,30 | ×1,36 | ×1,60 | ×1,15 | ×0,88 | ×0,91 | ×1,30 |
+| 6 (dios 7) | ×1,60 | ×1,72 | ×2,20 | ×1,30 | ×0,76 | ×0,82 | ×1,60 |
+| 9 (dios 10) | ×1,90 | ×2,08 | ×2,80 | ×1,45 | ×0,64 | ×0,73 | ×1,90 |
+
+Esto se suma a la progresión fija de cada raza (vida, armadura, daño AoE). Los números son editables en el XML sin recompilar. El hediff se aplica cuando el dios entra por primera vez a un mapa (`Source/Ascension.cs`) y se ve en su pestaña de salud.
 
 ## Mods obligatorios
 
@@ -58,11 +64,11 @@ Log esperado:
 
 ## Multiplayer
 
-Toda la lógica de la cadena (creación de quests, avance y recompensas) se ejecuta **solo en el host** (`Multiplayer.IsHost`). Los sitios, pawns y objetos se crean con `PawnGenerator.GeneratePawn`, `GenSpawn.Spawn` y el flujo de quests vanilla, que RimWorld Multiplayer ya sincroniza. No hay estados propios que sincronizar a mano.
+La **creación de quests y la entrega del botín** se ejecutan **solo en el host** (`Multiplayer.IsHost`). El **registro de muertes** (que alimenta la Ascensión) es estado simple que corre igual en todos los peers, para que la dificultad sea idéntica para todos. Los sitios, pawns y objetos se crean con `PawnGenerator.GeneratePawn`, `GenSpawn.Spawn` y el flujo de quests vanilla, que RimWorld Multiplayer ya sincroniza. No hay estados propios que sincronizar a mano.
 
 Además, `Source/SpawnGuard.cs` añade una segunda pasada en `Map.FinalizeInit`: llama al hook de Isekai y, si por cualquier motivo el jefe no está en el mapa del sitio, lo genera directamente allí. Esto evita que una quest se complete con el sitio vacío.
 
-La cadena avanza con la muerte del jefe (cotejando `Pawn.kindDef`, no `Pawn.def`, que es la raza). Si una quest termina por vencimiento o fallo sin que se registrara la muerte, `GodChainComponent` también la cierra y programa la siguiente 7 días después, para que la cadena nunca se quede parada.
+La cadena avanza con la muerte del jefe (cotejando `Pawn.kindDef`, no `Pawn.def`, que es la raza). Si una quest termina por vencimiento o fallo sin que se registrara la muerte, `GodChainComponent` la cierra y vuelve a ofrecer **el mismo dios** 7 días después, para que nadie se salte un jefe.
 
 ---
 
@@ -87,29 +93,36 @@ El dios final es el único que suelta **dos** cofres de jade y las reliquias de 
 
 - **Vida**: `baseHealthScale` de **149,5** (dios 1) a **1225** (dios 10): diez veces el valor original, creciendo con el eslabón de la cadena.
 - **Hechizos adicionales** (todos los dioses, vía `CompManaCore`): **Prismatic Cage**, **Sunburst**, **Sword of Heaven**, **Advent** y **Mana Domain: Elysium**, además de los de su afinidad Light.
-- **Alcance**: `SpellContext.Range` se multiplica por `1 + 0,5 × nivel` y recibe `+6 × nivel` celdas, para que peleen a distancia. El rango crece con cada eslabón.
+- **Alcance**: `SpellContext.Range` se multiplica por `1 + 0,25 × nivel` y recibe `+3 × nivel` celdas, con un tope de **80 celdas** (`Patch_GodSpellRange`), para que peleen a distancia sin cubrir todo el mapa.
 - **Jefes de mundo**: `isBoss=true` en los 10 `PawnKindDef`, `combatPower` de 3700 a 11800 (elegibles para el sistema de world boss de Isekai) y spawn en sitios del mapa mundial.
 
 ---
 
 ## Drop table
 
-El botín se genera **al morir el dios**, desde código del host con `GenPlace.TryPlaceThing` (camino vanilla sincronizado por MP). Se dejó de usar `fixedInventory` porque un inventario grande puede hacer fallar `PawnGenerator` y dejar el sitio de la quest vacío. Además, el cofre utiliza el sistema de reel de Isekai Dungeons y puede contener **cualquier arma/armadura forjable** de la partida, con sesgo por grado técnico del cofre.
+El botín se genera **al morir el dios** en el lugar donde cayó (la posición se captura en un prefijo de `Pawn.Kill`, porque después de morir el pawn ya no tiene mapa), desde código del host con `GenPlace.TryPlaceThing` (camino vanilla sincronizado por MP). Se dejó de usar `fixedInventory` porque un inventario grande puede hacer fallar `PawnGenerator` y dejar el sitio de la quest vacío. Además, el cofre utiliza el sistema de reel de Isekai Dungeons y puede contener **cualquier arma/armadura forjable** de la partida, con sesgo por grado técnico del cofre.
+
+### Botín de Isekai Creatures
+
+Además de las reliquias propias, cada dios suelta:
+
+- **Un lote de la tabla de botín de Isekai Creatures** (`IsekaiQuestNarrative.GenerateLoot`): núcleos de maná, núcleos de refuerzo, fragmentos de estrella, componentes espaciales, plasteel, oro y medicina ultratech. El rango del lote crece con la cadena: **S** (dioses 1-3), **SS** (4-6), **SSS** (7-9) y **Nation ×2** (dios 10).
+- **El arma legendaria de Isekai Creatures** (`IsekaiWeapon_ArchangelsWrath`), mediante la tabla `IsekaiWeaponDrops` del propio addon, con su carta de aviso: probabilidad de **15 % (dios 1) a 71 % (dios 9)**, y **100 % con el Dios Supremo**.
 
 ### Botín garantizado por dios
 
 | # | Espada (Melee) | Arco (Ranged) | Anillo (Mage) | Collar | Cofre |
 |---:|---|---|---|---|---|
-| 1 | `IsekaiGodRelic_Melee_T1` | `IsekaiGodRelic_Ranged_T1` | `IsekaiGodRelic_Mage_T1` | `IsekaiGodRelic_Amulet_T1` | Bronce ×1 |
-| 2 | `IsekaiGodRelic_Melee_T2` | `IsekaiGodRelic_Ranged_T2` | `IsekaiGodRelic_Mage_T2` | `IsekaiGodRelic_Amulet_T2` | Bronce ×1 |
-| 3 | `IsekaiGodRelic_Melee_T3` | `IsekaiGodRelic_Ranged_T3` | `IsekaiGodRelic_Mage_T3` | `IsekaiGodRelic_Amulet_T3` | Bronce ×1 |
-| 4 | `IsekaiGodRelic_Melee_T4` | `IsekaiGodRelic_Ranged_T4` | `IsekaiGodRelic_Mage_T4` | `IsekaiGodRelic_Amulet_T4` | Plata ×1 |
-| 5 | `IsekaiGodRelic_Melee_T5` | `IsekaiGodRelic_Ranged_T5` | `IsekaiGodRelic_Mage_T5` | `IsekaiGodRelic_Amulet_T5` | Plata ×1 |
-| 6 | `IsekaiGodRelic_Melee_T6` | `IsekaiGodRelic_Ranged_T6` | `IsekaiGodRelic_Mage_T6` | `IsekaiGodRelic_Amulet_T6` | Plata ×1 |
-| 7 | `IsekaiGodRelic_Melee_T7` | `IsekaiGodRelic_Ranged_T7` | `IsekaiGodRelic_Mage_T7` | `IsekaiGodRelic_Amulet_T7` | Oro ×1 |
-| 8 | `IsekaiGodRelic_Melee_T8` | `IsekaiGodRelic_Ranged_T8` | `IsekaiGodRelic_Mage_T8` | `IsekaiGodRelic_Amulet_T8` | Oro ×1 |
-| 9 | `IsekaiGodRelic_Melee_T9` | `IsekaiGodRelic_Ranged_T9` | `IsekaiGodRelic_Mage_T9` | `IsekaiGodRelic_Amulet_T9` | Oro ×1 |
-| 10 | `IsekaiGodRelic_Melee_T10` | `IsekaiGodRelic_Ranged_T10` | `IsekaiGodRelic_Mage_T10` | `IsekaiGodRelic_Amulet_T10` | **Jade ×2** |
+| 1 | `IsekaiGodRelic_Melee_TierOne` | `IsekaiGodRelic_Ranged_TierOne` | `IsekaiGodRelic_Mage_TierOne` | `IsekaiGodRelic_Amulet_TierOne` | Bronce ×1 |
+| 2 | `IsekaiGodRelic_Melee_TierTwo` | `IsekaiGodRelic_Ranged_TierTwo` | `IsekaiGodRelic_Mage_TierTwo` | `IsekaiGodRelic_Amulet_TierTwo` | Bronce ×1 |
+| 3 | `IsekaiGodRelic_Melee_TierThree` | `IsekaiGodRelic_Ranged_TierThree` | `IsekaiGodRelic_Mage_TierThree` | `IsekaiGodRelic_Amulet_TierThree` | Bronce ×1 |
+| 4 | `IsekaiGodRelic_Melee_TierFour` | `IsekaiGodRelic_Ranged_TierFour` | `IsekaiGodRelic_Mage_TierFour` | `IsekaiGodRelic_Amulet_TierFour` | Plata ×1 |
+| 5 | `IsekaiGodRelic_Melee_TierFive` | `IsekaiGodRelic_Ranged_TierFive` | `IsekaiGodRelic_Mage_TierFive` | `IsekaiGodRelic_Amulet_TierFive` | Plata ×1 |
+| 6 | `IsekaiGodRelic_Melee_TierSix` | `IsekaiGodRelic_Ranged_TierSix` | `IsekaiGodRelic_Mage_TierSix` | `IsekaiGodRelic_Amulet_TierSix` | Plata ×1 |
+| 7 | `IsekaiGodRelic_Melee_TierSeven` | `IsekaiGodRelic_Ranged_TierSeven` | `IsekaiGodRelic_Mage_TierSeven` | `IsekaiGodRelic_Amulet_TierSeven` | Oro ×1 |
+| 8 | `IsekaiGodRelic_Melee_TierEight` | `IsekaiGodRelic_Ranged_TierEight` | `IsekaiGodRelic_Mage_TierEight` | `IsekaiGodRelic_Amulet_TierEight` | Oro ×1 |
+| 9 | `IsekaiGodRelic_Melee_TierNine` | `IsekaiGodRelic_Ranged_TierNine` | `IsekaiGodRelic_Mage_TierNine` | `IsekaiGodRelic_Amulet_TierNine` | Oro ×1 |
+| 10 | `IsekaiGodRelic_Melee_TierTen` | `IsekaiGodRelic_Ranged_TierTen` | `IsekaiGodRelic_Mage_TierTen` | `IsekaiGodRelic_Amulet_TierTen` | **Jade ×2** |
 
 ### Especialización por clase
 
@@ -137,11 +150,17 @@ Todas las reliquias llevan el tag `IsekaiCreatureArtifact`, por lo que también 
 ```
 About/About.xml              Dependencias y carga
 Defs/Races/                  10 ThingDefs de raza
-Defs/Kinds/                  10 PawnKindDefs + fixedInventory
+Defs/Kinds/                  10 PawnKindDefs
 Defs/Items/                  40 reliquias + 10 proyectiles
-Defs/Languages/Spanish/      Textos en español
-Source/Startup.cs            Registro de rangos + avance de cadena
-Source/GodChainComponent.cs  Quest chain (host only)
+Defs/Hediffs/                Ascensión (escala de dificultad por dioses caídos)
+Languages/Spanish/           Textos en español
+Source/Startup.cs            Registro de rangos, parches Harmony, hook de muerte
+Source/GodChainComponent.cs  Quest chain y conteo de muertes
+Source/Ascension.cs          Aplica el hediff de Ascensión al nacer cada dios
+Source/GodLoot.cs            Botín: reliquias + Isekai Creatures + cofres
+Source/BossMagic.cs          Hechizos extra y alcance de los dioses
+Source/SpawnGuard.cs         Respaldo de spawn en el sitio de la quest
+Source/ChainInstaller.cs     Instala el componente en partidas ya empezadas
 Source/ref/                  DLLs de referencia para recompilar
 Assemblies/                  DLL compilado
 docs/images/                 Imágenes del README
@@ -150,4 +169,4 @@ LEEME.txt                    Instrucciones rápidas
 
 ## Estado
 
-Compilado con .NET 10: **0 errores, 0 advertencias**. XML validado. Sin prueba en partida real todavía; si aparece un error en el log con el prefijo `[Isekai Dioses Alados]`, adjúntalo para corregirlo.
+**Hay que recompilar** (`dotnet build Source/IsekaiDiosesAlados.csproj`): el `Assemblies/IsekaiDiosesAlados.dll` incluido en versiones anteriores no contiene estos cambios. XML validado y firmas de las APIs de Isekai y Mana Odyssey comprobadas contra los DLL de `Source/ref/`. Sin prueba en partida real todavía; si aparece un error en el log con el prefijo `[Isekai Dioses Alados]`, adjúntalo para corregirlo.

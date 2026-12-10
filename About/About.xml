@@ -3,10 +3,10 @@
   <name>ISEKAI DIOSES ALADOS - 10 Jefes Finales</name>
   <author>OpenCode</author>
   <packageId>opencode.isekaidiosesalados</packageId>
-  <modVersion>2.0.0</modVersion>
+  <modVersion>1.1</modVersion>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description><![CDATA[
-Diez dioses alados de poder creciente para Isekai, con magia de Mana Odyssey y botÃ­n por clase.
+Diez dioses alados de poder creciente para Isekai, con magia de Mana Odyssey y botín por clase y una dificultad que crece con cada dios caído.
 Los eventos son quests de sitio en el mapa mundial, creadas en el host y sincronizadas por RimWorld Multiplayer.
 Requiere Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons, Mana Odyssey, Harmony y (opcional) RimWorld Multiplayer.
   ]]></description>
