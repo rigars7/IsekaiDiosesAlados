@@ -1,6 +1,7 @@
-ISEKAI DIOSES ALADOS v1.2 - 10 jefes finales (RimWorld 1.7)
+ISEKAI DIOSES ALADOS v1.3 - 10 jefes finales (RimWorld 1.7)
 
-IDENTIFICACION: About.xml modVersion=1.2 / DLL AssemblyVersion=1.2.0.0
+IDENTIFICACION: About.xml modVersion=1.3 / DLL AssemblyVersion=1.3.0.0
+CAMBIO 1.3: Giant Creature Framework es dependencia obligatoria; los jefes nuevos se crearan con GCF.
 CAMBIO 1.2: la siguiente mision aparece al instante de matar al dios.
 
 CONTENIDO
@@ -11,8 +12,8 @@ CONTENIDO
   (el dios final suelta 2 cofres de jade y las mejores reliquias).
 - Quest de sitio en el mapa mundial creada con el sistema propio de Isekai.
 - Primera quest disponible desde el día 1, sin vencimiento hasta que la aceptes.
-- Después de cada victoria, la siguiente aparece 7 días después (14 días para aceptarla).
-  Si una oferta termina sin que el dios muera, se vuelve a ofrecer el mismo.
+- Después de cada victoria, la siguiente aparece INMEDIATAMENTE (14 días para aceptarla).
+  Si una oferta termina sin que el dios muera, se vuelve a ofrecer el mismo a los 7 días.
 - ASCENSIÓN: cada dios que mates fortalece a los siguientes (potencia, daño mágico, maná,
   velocidad de lanzamiento y enfriamientos de Mana Odyssey). Editable en Defs\Hediffs.
 - Cada dios suelta además un lote del botín de Isekai Creatures y puede soltar su arma legendaria.
@@ -24,7 +25,8 @@ INSTALACIÓN
 1. Copia la carpeta "IsekaiDiosesAlados" a:
    C:\Users\Chelo\Downloads\AnkerGames\Games\RimWorld-261\RimWorld\Mods\
 2. Actívala en el cargador de mods en TODOS los jugadores (host e invitados),
-   después de Isekai Leveling, Isekai Creatures, Isekai Dungeons, Mana Odyssey y Multiplayer.
+   después de Isekai Leveling, Isekai Creatures, Isekai Dungeons, Mana Odyssey,
+   Giant Creature Framework y Multiplayer.
 3. Al iniciar una partida nueva verás la primera quest en la pestaña de Quests.
    Si ya tenías una partida, la primera quest aparecerá al cargar.
 

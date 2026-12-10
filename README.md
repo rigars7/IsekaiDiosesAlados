@@ -1,6 +1,6 @@
 # ISEKAI DIOSES ALADOS
 
-**Versión: 1.2** (`About.xml` = 1.2, DLL `AssemblyVersion` = 1.2.0.0).
+**Versión: 1.3** (`About.xml` = 1.3, DLL `AssemblyVersion` = 1.3.0.0).
 
 **10 jefes finales alados de poder creciente para RimWorld 1.7**, construidos sobre Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons y Mana Odyssey. Compatible con RimWorld Multiplayer.
 
@@ -12,6 +12,7 @@
 
 ## Historial de versiones
 
+- **1.3** – **Giant Creature Framework** añadido como dependencia obligatoria. A partir de esta versión, los jefes nuevos se crearán con GCF (rigs multiparte, fases, barras de vida de jefe, partes y armas); los 10 dioses actuales siguen usando la base de Isekai hasta su migración.
 - **1.2** – La siguiente misión se entrega **inmediatamente** al matar al dios (antes esperaba 7 días). Si una oferta falla o expira sin kill, se reoferta el mismo dios a los 7 días.
 - **1.1** – Botín en tres capas (reliquias + `IsekaiQuestNarrative.GenerateLoot` + cofres), registro del arma legendaria en `IsekaiWeaponDrops.Table`, `Hediff` de Ascensión con `statFactors` de Mana Odyssey e idioma en `Languages/`.
 
@@ -46,6 +47,7 @@ Para que funcione correctamente **deben estar activos**:
 3. **ISEKAI CREATURES ADD-ON** (`Poupun.IsekaiCreaturesAddon`) – raza base del Arcángel y tabla de rangos.
 4. **ISEKAI DUNGEONS ADD-ON** (`Poupun.IsekaiDungeonsAddon`) – cofres y sistema de reel.
 5. **MANA ODYSSEY** (`JellyCreative.AManaOdyssey`) – magia, hechizos y anillos artefacto.
+6. **Giant Creature Framework** (`sanguo.giantcreatureframework`) – base para crear jefes colosales multiparte a partir de ahora.
 
 Opcional pero recomendado: **RimWorld Multiplayer** (`rimworld.multiplayer`). Sin él el mod funciona en singleplayer; con él, la cadena corre solo en el host.
 

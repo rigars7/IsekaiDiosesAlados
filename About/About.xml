@@ -3,7 +3,7 @@
   <name>ISEKAI DIOSES ALADOS - 10 Jefes Finales</name>
   <author>OpenCode</author>
   <packageId>opencode.isekaidiosesalados</packageId>
-  <modVersion>1.2</modVersion>
+  <modVersion>1.3</modVersion>
   <supportedVersions><li>1.7</li></supportedVersions>
   <description><![CDATA[
 Diez dioses alados de poder creciente para Isekai, con magia de Mana Odyssey y botín por clase y una dificultad que crece con cada dios caído.
@@ -16,11 +16,13 @@ Requiere Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons, Mana Odyssey, H
     <li><packageId>Poupun.IsekaiCreaturesAddon</packageId><displayName>Isekai Creatures</displayName></li>
     <li><packageId>Poupun.IsekaiDungeonsAddon</packageId><displayName>Isekai Dungeons</displayName></li>
     <li><packageId>JellyCreative.AManaOdyssey</packageId><displayName>MANA ODYSSEY</displayName></li>
+    <li><packageId>sanguo.giantcreatureframework</packageId><displayName>Giant Creature Framework</displayName></li>
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li><li>Ludeon.RimWorld</li>
     <li>JellyCreative.IsekaiLeveling</li><li>Poupun.IsekaiCreaturesAddon</li>
     <li>Poupun.IsekaiDungeonsAddon</li><li>JellyCreative.AManaOdyssey</li>
+    <li>sanguo.giantcreatureframework</li>
     <li>rimworld.multiplayer</li>
   </loadAfter>
 </ModMetaData>
