@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
   <!--
-    Serafín Colosal - original skeletal rig: one solid core, two canopy wings,
+    SerafÃ­n Colosal - original skeletal rig: one solid core, two canopy wings,
     one canopy head. Pivots/sockets/strike points are expressed as UV coordinates
     so they do not depend on the source image resolution.
 
@@ -14,7 +14,7 @@
   -->
   <GiantCreatureFramework.GiantRigDef>
     <defName>IG_Colossus_Rig</defName>
-    <label>rig del Serafín Colosal</label>
+    <label>rig del SerafÃ­n Colosal</label>
 
     <portraitScaleFactor>0.22</portraitScaleFactor>
     <walkCycleDistance>3.4</walkCycleDistance>
@@ -29,13 +29,13 @@
     </meleeAttackAnims>
 
     <healthBarDef>GCF_HealthBar_TopBossClean</healthBarDef>
-    <healthBarTitleOverride>Serafín Colosal</healthBarTitleOverride>
+    <healthBarTitleOverride>SerafÃ­n Colosal</healthBarTitleOverride>
 
     <nodes>
-      <!-- CORE: the only CoreSolid node. Provides the real blocking footprint. -->
+      <!-- CORE: the only CoreHull node. Provides the real blocking footprint. -->
       <li>
         <nodeId>ig_colossus_core</nodeId>
-        <label>núcleo celestial</label>
+        <label>nÃºcleo celestial</label>
         <texPath>Things/Pawns/Archangel/Archangel_Large_body</texPath>
         <drawSize>(8, 6)</drawSize>
         <pivotUV>(0.5, 0.5)</pivotUV>
@@ -47,7 +47,7 @@
         <hideWhenMissing>false</hideWhenMissing>
         <contributesToHitbox>true</contributesToHitbox>
         <contributesToCollision>true</contributesToCollision>
-        <collisionRole>CoreSolid</collisionRole>
+        <collisionRole>CoreHull</collisionRole>
         <alphaThreshold>32</alphaThreshold>
         <damageMultiplier>0.75</damageMultiplier>
         <armorMultiplier>1.15</armorMultiplier>
@@ -153,10 +153,10 @@
         </partAttacks>
       </li>
 
-      <!-- HEAD: forward-reaching canopy (never a blocking CoreSolid node). -->
+      <!-- HEAD: forward-reaching canopy (never a blocking CoreHull node). -->
       <li>
         <nodeId>ig_colossus_head</nodeId>
-        <label>cabeza seráfica</label>
+        <label>cabeza serÃ¡fica</label>
         <parentId>ig_colossus_core</parentId>
         <texPath>Things/Pawns/Archangel/Archangel_Large_body_south</texPath>
         <drawSize>(3.2, 2.6)</drawSize>
@@ -180,3 +180,4 @@
   </GiantCreatureFramework.GiantRigDef>
 
 </Defs>
+

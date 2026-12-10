@@ -1,6 +1,7 @@
-ISEKAI DIOSES ALADOS v1.4 - 10 jefes finales + Serafin Colosal GCF (RimWorld 1.7)
+ISEKAI DIOSES ALADOS v1.5 - 10 jefes finales + Serafin Colosal GCF (RimWorld 1.7)
 
-IDENTIFICACION: About.xml modVersion=1.4 / DLL AssemblyVersion=1.4.0.0
+IDENTIFICACION: About.xml modVersion=1.5 / DLL AssemblyVersion=1.5.0.0
+CAMBIO 1.5: corregidos CoreHull, lifeStageAges, gestationPeriodDays y frostbite del coloso GCF.
 CAMBIO 1.4: nuevo jefe GCF "Serafin Colosal" (IG_Colossus), spawneable desde el spawner de desarrollo.
 CAMBIO 1.3: Giant Creature Framework es dependencia obligatoria; los jefes nuevos se crearan con GCF.
 CAMBIO 1.2: la siguiente mision aparece al instante de matar al dios.

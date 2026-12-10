@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
   <!--
-    Serafín Colosal - race host. Rendering is fully driven by the shared GCF
+    SerafÃ­n Colosal - race host. Rendering is fully driven by the shared GCF
     skeletal render tree plus IG_Colossus_Rig; melee is driven by part attacks,
     so the legacy <tools> list is deliberately empty.
   -->
   <ThingDef ParentName="AnimalThingBase">
     <defName>IG_Colossus_Race</defName>
-    <label>Serafín Colosal</label>
-    <description>Un coloso alado de luz y plumas de ámbar. Sus alas pueden segar filas enteras y su sola presencia extingue la voluntad de resistir.</description>
+    <label>SerafÃ­n Colosal</label>
+    <description>Un coloso alado de luz y plumas de Ã¡mbar. Sus alas pueden segar filas enteras y su sola presencia extingue la voluntad de resistir.</description>
 
     <statBases>
       <MoveSpeed>4.6</MoveSpeed>
@@ -35,7 +35,7 @@
       <baseHungerRate>0</baseHungerRate>
       <baseBodySize>6.5</baseBodySize>
       <baseHealthScale>32</baseHealthScale>
-      <lifeExpectancy>5000</lifeExpectancy>
+      <lifeExpectancy>5000</lifeExpectancy>`n      <gestationPeriodDays>1</gestationPeriodDays>`n      <lifeStageAges>`n        <li><def>AnimalAdult</def><minAge>0</minAge></li>`n      </lifeStageAges>
       <canBecomeShambler>false</canBecomeShambler>
       <manhunterOnDamageChance>1.0</manhunterOnDamageChance>
       <manhunterOnTameFailChance>1.0</manhunterOnTameFailChance>
@@ -54,3 +54,4 @@
   </ThingDef>
 
 </Defs>
+
