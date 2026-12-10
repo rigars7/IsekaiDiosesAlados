@@ -10,10 +10,10 @@ namespace IsekaiDiosesAlados;
 
 /// <summary>
 /// The quest chain. Offers the first winged god from day one with no expiry, so the player can
-/// accept it whenever ready. After each god is killed, the next offer appears seven days later
-/// with a fortnight to accept. If an offer ends without the god dying (it expired, the site was
-/// lost, the colonists were wiped), the SAME god is offered again after seven days: the chain only
-/// moves forward on a kill, because that is what drives the Ascension difficulty.
+/// accept it whenever ready. As soon as a god is killed, the NEXT god's quest is offered on the
+/// very next tick (with a fortnight to accept). If an offer ends without the god dying (it expired,
+/// the site was lost, the colonists were wiped), the SAME god is offered again after seven days:
+/// the chain only moves forward on a kill, because that is what drives the Ascension difficulty.
 /// Quests are created through Isekai's own hunt-quest worker, on the host; the resulting site and
 /// pawns use vanilla paths that MP syncs. Recording kills (see <see cref="NotifyGodKilled"/>) is plain
 /// state that runs on every peer.
@@ -144,13 +144,15 @@ public class GodChainComponent : GameComponent
         killed[index] = true;
 
         Messages.Message("[Isekai Dioses Alados] " + Nombre(index) + " ha caído (" + KillCount + "/" + Startup.Count + ")."
-            + (KillCount < Startup.Count ? " Los dioses restantes se fortalecen." : " Los diez dioses han muerto."),
+            + (KillCount < Startup.Count ? " La siguiente misión ya está disponible. Los dioses restantes se fortalecen."
+                                         : " Los diez dioses han muerto."),
             MessageTypeDefOf.PositiveEvent);
 
         if (index != nextIndex) return;
         currentQuestName = null;
         SkipKilledGods();
-        nextTick = nextIndex < Startup.Count ? Now + RepeatDays * DayTicks : -1;
+        // The next mission is given right away, on the next tick, not seven days later.
+        nextTick = nextIndex < Startup.Count ? Now : -1;
     }
 
     public override void ExposeData()

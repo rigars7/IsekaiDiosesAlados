@@ -1,5 +1,7 @@
 # ISEKAI DIOSES ALADOS
 
+**Versión: 1.2** (`About.xml` = 1.2, DLL `AssemblyVersion` = 1.2.0.0).
+
 **10 jefes finales alados de poder creciente para RimWorld 1.7**, construidos sobre Isekai RPG Leveling, Isekai Creatures, Isekai Dungeons y Mana Odyssey. Compatible con RimWorld Multiplayer.
 
 ![Dios alado (arte base del Arcángel de Isekai Creatures)](docs/images/god_archangel.png)
@@ -8,6 +10,11 @@
 
 ---
 
+## Historial de versiones
+
+- **1.2** – La siguiente misión se entrega **inmediatamente** al matar al dios (antes esperaba 7 días). Si una oferta falla o expira sin kill, se reoferta el mismo dios a los 7 días.
+- **1.1** – Botín en tres capas (reliquias + `IsekaiQuestNarrative.GenerateLoot` + cofres), registro del arma legendaria en `IsekaiWeaponDrops.Table`, `Hediff` de Ascensión con `statFactors` de Mana Odyssey e idioma en `Languages/`.
+
 ## Concepto
 
 Una cadena de diez encounters. Cada dios es más grande, más resistente y lanza magia de mayor nivel que el anterior. Todos tienen **ataque de área de gran radio** y armadura Alta: pensados para ser un desafío de final de juego, no carne de cañón.
@@ -15,7 +22,7 @@ Una cadena de diez encounters. Cada dios es más grande, más resistente y lanza
 - **Razas**: derivadas de `IsekaiArchangel_RaceBase`, por lo que heredan `RaceMagic` de Mana Odyssey (afinidad Light) y son magos incluso sin serlo.
 - **Rangos**: registrados en código como **SSS** (dioses 1-7) y **Nation** (dioses 8-10) mediante `AuthoredCreatureRanks.Register`.
 - **Ataques**: espada celestial + lanza de luz, y un `CompProperties_AoeStrike` con radio `7 + nivel` y daño `60 + 22 × nivel`.
-- **Evento**: quest de cacería de sitio en el mapa mundial, creada por el worker propio de Isekai. La primera está disponible desde el día 1, **sin vencimiento** hasta que la aceptes. Tras matar a un dios, la siguiente aparece **7 días después**, con 14 días para aceptarla. Si una oferta termina sin que el dios muera (vence, se pierde el sitio o caen tus colonos), **se vuelve a ofrecer el mismo dios** a los 7 días: la cadena solo avanza con una muerte.
+- **Evento**: quest de cacería de sitio en el mapa mundial, creada por el worker propio de Isekai. La primera está disponible desde el día 1, **sin vencimiento** hasta que la aceptes. **Al matar a un dios, la siguiente misión aparece de inmediato** (en el siguiente tick), con 14 días para aceptarla. Si una oferta termina sin que el dios muera (vence, se pierde el sitio o caen tus colonos), **se vuelve a ofrecer el mismo dios** a los 7 días: la cadena solo avanza con una muerte.
 
 ## Ascensión: la dificultad sube con cada dios caído
 
